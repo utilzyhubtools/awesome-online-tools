@@ -1200,6 +1200,14 @@
     "url": "https://create.vista.com/"
   },
   {
+    "name": "TrueDraft CAD",
+    "url": "https://www.truedraftcad.com/",
+    "description": "Open-source browser-based 2D and 3D floor plan CAD studio with DXF import, sketch tracing, material takeoff, and PDF, DXF, OBJ, and STL export.",
+    "category": "Design Tools",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "AI photo editor for product photography with background remover, upscaler and design templates for sellers.",
     "featured": false,
