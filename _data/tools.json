@@ -1374,5 +1374,13 @@
     "name": "Adobe Color",
     "pricing": "Free",
     "url": "https://color.adobe.com/"
+  },
+  {
+    "category": "Developer Tools",
+    "description": "Format, validate, repair and compare JSON in a tree view with error highlighting, sorting and minifying, free with no signup required.",
+    "featured": false,
+    "name": "500Toolbox JSON Formatter",
+    "pricing": "Free",
+    "url": "https://www.500toolbox.com/tools/developer/json-formatter"
   }
 ]
