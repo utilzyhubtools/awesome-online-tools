@@ -1398,5 +1398,37 @@
     "name": "Adobe Color",
     "pricing": "Free",
     "url": "https://color.adobe.com/"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Free CRS calculator for Canada Express Entry — 2026 points grid, CLB converter and draw cut-offs, no sign-up.",
+    "featured": false,
+    "name": "CRS Point Checker",
+    "pricing": "Free",
+    "url": "https://crspointchecker.com"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Free ATAR calculator for Australia — VCE, HSC, QCE, WACE and SACE estimates with a study-score calculator, no sign-up.",
+    "featured": false,
+    "name": "ATAR Score",
+    "pricing": "Free",
+    "url": "https://atarscore.com"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Free statistics calculator with 10 tools — mean, median, mode, standard deviation, variance, probability and more, no sign-up.",
+    "featured": false,
+    "name": "My Statistics Calculator",
+    "pricing": "Free",
+    "url": "https://mystatisticscalculator.com"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Free Japanese online calculator — scientific, tax (10%/8%), age with era calendar, and BMI tools.",
+    "featured": false,
+    "name": "Dentaku Online",
+    "pricing": "Free",
+    "url": "https://dentakuonline.com"
   }
 ]
