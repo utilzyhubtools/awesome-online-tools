@@ -1248,6 +1248,14 @@
     "url": "https://www.hipdf.com/"
   },
   {
+    "name": "Filenoodle",
+    "url": "https://filenoodle.com/",
+    "description": "Free browser-based tools to merge, compress, split, convert and sign PDFs, edit images and handle everyday file tasks, with no uploads, account or ads.",
+    "category": "PDF Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "File Converters",
     "description": "Free online converter for documents, images, audio, video and ebooks without installing any software.",
     "featured": false,
