@@ -1381,7 +1381,7 @@
     "featured": false,
     "name": "Quizlet",
     "pricing": "Freemium",
-    "url": "https://quizlet.com/"
+    "url": "https://quizlet.com/" }, { "category": "Education Tools", "description": "Free exact radical simplifier for square and cube roots, showing step-by-step working and factor trees.", "featured": false, "name": "Simplify Radicals Calculator", "pricing": "Free", "url": "https://simplifyradicalscalculator.com/"
   },
   {
     "category": "Color Tools",
