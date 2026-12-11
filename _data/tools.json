@@ -1320,6 +1320,14 @@
     "url": "https://www.metric-conversions.org/"
   },
   {
+    "category": "Calculator Tools",
+    "description": "Free flooring cost calculator comparing professional installation with DIY, breaking out materials, labor, removal and supplies with a 10% waste allowance.",
+    "featured": false,
+    "name": "ProjectBuildCalc",
+    "pricing": "Free",
+    "url": "https://projectbuildcalc.com/"
+  },
+  {
     "category": "Social Media Tools",
     "description": "Social media management platform to schedule posts, track performance and manage multiple accounts across networks from one simple dashboard.",
     "featured": false,
