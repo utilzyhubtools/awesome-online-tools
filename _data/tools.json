@@ -176,6 +176,14 @@
     "url": "https://jsonlint.com/"
   },
   {
+    "category": "Developer Tools",
+    "description": "Find and replace text in bulk with plain text or regex, match case, whole word and per-line mode, privately in your browser.",
+    "featured": false,
+    "name": "Online Ctrl+H",
+    "pricing": "Free",
+    "url": "https://ctrlh.pages.dev/"
+  },  
+  {
     "category": "PDF Tools",
     "description": "Online PDF toolset to merge, split, compress, convert and sign PDF files, used by hundreds of millions monthly.",
     "featured": false,
