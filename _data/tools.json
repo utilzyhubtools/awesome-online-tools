@@ -1320,6 +1320,14 @@
     "url": "https://www.metric-conversions.org/"
   },
   {
+  "category": "Calculator Tools",
+  "description": "Free square footage calculator for rooms, floors and walls, with flooring, carpet, tile, paint and concrete material estimates and waste allowance.",
+  "featured": false,
+  "name": "SQCalculator",
+  "pricing": "Free",
+  "url": "https://sqcalculator.com/"
+},
+  {
     "category": "Social Media Tools",
     "description": "Social media management platform to schedule posts, track performance and manage multiple accounts across networks from one simple dashboard.",
     "featured": false,
