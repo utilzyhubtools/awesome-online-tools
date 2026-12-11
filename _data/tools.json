@@ -1368,6 +1368,14 @@
     "url": "https://calendly.com/"
   },
   {
+    "category": "Productivity Tools",
+    "description": "Free browser toolbox for PDF and image tasks, writing, unit conversion, JSON formatting and developer utilities.",
+    "featured": false,
+    "name": "GoodDo Tools",
+    "pricing": "Free",
+    "url": "https://tools.gooddo.net/"
+  },
+  {
     "category": "Education Tools",
     "description": "Free learning platform with courses, lessons and practice exercises in math, science, computing, humanities and more for all ages.",
     "featured": false,
