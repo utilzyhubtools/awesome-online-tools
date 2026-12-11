@@ -1367,7 +1367,7 @@
     "pricing": "Freemium",
     "url": "https://calendly.com/"
   },
-  {
+    {
     "category": "Education Tools",
     "description": "Free learning platform with courses, lessons and practice exercises in math, science, computing, humanities and more for all ages.",
     "featured": false,
@@ -1391,6 +1391,14 @@
     "pricing": "Free",
     "url": "https://paletton.com/"
   },
+  {
+    "category": "Productivity Tools",
+    "description": "Free browser tools for PDFs, images, text and Asia-focused calculators; no sign-up, files processed locally on your device.",
+    "featured": false,
+    "name": "RozKaTool",
+    "pricing": "Free",
+    "url": "https://asaantools.pages.dev/"
+  }, 
   {
     "category": "Color Tools",
     "description": "Adobe's color wheel tool to create, explore and save color palettes and themes, with extraction from uploaded images.",
