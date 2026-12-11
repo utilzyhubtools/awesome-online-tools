@@ -1398,5 +1398,13 @@
     "name": "Adobe Color",
     "pricing": "Free",
     "url": "https://color.adobe.com/"
+  },
+  {
+    "category": "Exam Tools",
+    "description": "Combine semester GPAs and credit hours into a cumulative CGPA, then plan the grades needed for a target.",
+    "featured": false,
+    "name": "CalcLabb CGPA Calculator",
+    "pricing": "Free",
+    "url": "https://calclabb.com/education/cgpa-calculator"
   }
 ]
