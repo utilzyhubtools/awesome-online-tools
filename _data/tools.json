@@ -152,6 +152,14 @@
     "url": "https://sufyanstore.online/tool-unclaimed-money-finder"
   },
   {
+    "category": "Finance Tools",
+    "description": "Estimate European car import, registration, and annual road taxes across Ireland, Italy, Portugal, Austria, Belgium, Finland, and Denmark using official statutory formulas.",
+    "featured": false,
+    "name": "AutoTaxCheck",
+    "pricing": "Free",
+    "url": "https://autotaxcheck.com/"
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, beautify and validate JSON data online, free and private in your browser.",
     "featured": true,
