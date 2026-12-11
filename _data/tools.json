@@ -152,6 +152,14 @@
     "url": "https://sufyanstore.online/tool-unclaimed-money-finder"
   },
   {
+    "category": "Finance Tools",
+    "description": "Calculate New Zealand 2026-2027 PAYE take-home salary with IRD brackets, ACC levy, KiwiSaver, and Student Loan, directly in your browser without signup.",
+    "featured": false,
+    "name": "PayeCalc NZ",
+    "pricing": "Free",
+    "url": "https://payecalc.co.nz/"
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, beautify and validate JSON data online, free and private in your browser.",
     "featured": true,
