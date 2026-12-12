@@ -1176,6 +1176,14 @@
     "url": "https://swagger.io/"
   },
   {
+    "category": "Developer Tools",
+    "description": "Collection of free browser developer tools for formatting JSON, YAML, SQL and XML, decoding JWTs, hashing, cron parsing and UUID generation.",
+    "featured": false,
+    "name": "Buidl Now!",
+    "pricing": "Free",
+    "url": "https://buidlnow.com/"
+  },
+  {
     "category": "Design Tools",
     "description": "Virtual whiteboard for sketching hand-drawn style diagrams, wireframes and flowcharts with real-time collaboration.",
     "featured": false,
