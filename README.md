@@ -147,6 +147,7 @@ A curated directory of **160+ genuinely useful free online tools** — AI tools,
 - [Dutch Bros Calorie Calculator](https://dutchbroscaloriecalculators.com/) ⭐ — Free calculator for Dutch Bros drinks: calories, sugar, caffeine, protein, carbs and fat for 305 drinks in every size. _Free_
 - [LoadCairn Calculators](https://www.loadcairn.com/calculators) ⭐ — 100 free data center calculators for PUE, UPS sizing, cooling and fiber loss, each showing the formula used, with no signup required. _Freemium_
 - [Calculator.net](https://www.calculator.net/) — Large collection of free online calculators for finance, math, health, unit conversions and everyday calculations. _Free_
+- [EGTool](https://egtool.net/) — Free online calculators for paycheck, mortgage, loan, tax, math and PDF tools, with 2026 figures and instant results, no signup required. _Free_
 - [Omni Calculator](https://www.omnicalculator.com/) — Huge collection of over 3,000 free calculators covering finance, physics, math, health, construction and everyday problems. _Free_
 - [UnitConverters.net](https://www.unitconverters.net/) — Massively used unit conversion site for length, weight, temperature, currency and hundreds of other measurement units. _Free_
 - [RapidTables](https://www.rapidtables.com/) — Online reference of calculators, converters and tables for math, electricity, web design and science topics. _Free_
