@@ -72,6 +72,7 @@ A curated directory of **160+ genuinely useful free online tools** — AI tools,
 - [Seller Tool Shed Selling Price Calculator](https://sellertoolshed.com/selling-price-calculator/) ⭐ — Work out a selling price that covers costs and marketplace fees and reaches a target margin. _Free_
 - [Sub-Bleed Killer](https://zerobox.fastmesh.dev/app/sub-bleed-killer) ⭐ — Scan bank or credit card CSV statements locally in your browser to find recurring subscriptions and silent price hikes without uploading data. _Freemium_
 - [System Cracker Unclaimed Money Finder](https://sufyanstore.online/tool-unclaimed-money-finder) ⭐ — Search official unclaimed money databases in all 50 states plus DC from one page, with direct links to each state's claim portal. _Free_
+- [PayeCalc NZ](https://payecalc.co.nz/) — Calculate New Zealand 2026-2027 PAYE take-home salary with IRD brackets, ACC levy, KiwiSaver, and Student Loan, directly in your browser without signup. _Free_
 
 ### Developer Tools
 
