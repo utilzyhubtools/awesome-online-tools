@@ -1216,6 +1216,14 @@
     "url": "https://letsenhance.io/"
   },
   {
+    "category": "Image Tools",
+    "description": "Free online GIF, image, PDF and video tools including GIF maker, compressor, converter and downloader. Works in your browser.",
+    "featured": false,
+    "name": "GIF Toolkit",
+    "pricing": "Free",
+    "url": "https://giftoolkit.com"
+  },
+  {
     "category": "Video Tools",
     "description": "Audio and video editor that works like a document, with transcription, screen recording and AI voice tools.",
     "featured": false,
@@ -1320,6 +1328,14 @@
     "url": "https://www.metric-conversions.org/"
   },
   {
+    "category": "Calculator Tools",
+    "description": "Free Panda Express nutrition calculator to build a meal and see total calories, protein, sodium and macros instantly.",
+    "featured": false,
+    "name": "Panda Express Nutrition Calculator",
+    "pricing": "Free",
+    "url": "https://pandaexpressnutritioncalcu.com"
+  },
+  {
     "category": "Social Media Tools",
     "description": "Social media management platform to schedule posts, track performance and manage multiple accounts across networks from one simple dashboard.",
     "featured": false,
@@ -1334,6 +1350,14 @@
     "name": "Hootsuite",
     "pricing": "Freemium",
     "url": "https://www.hootsuite.com/"
+  },
+  {
+    "category": "Social Media Tools",
+    "description": "Free Instagram unfollowers tracker guides and tools to see who unfollowed you and who does not follow back.",
+    "featured": false,
+    "name": "Unfollowers Tracker",
+    "pricing": "Free",
+    "url": "https://unfollowertrackers.com"
   },
   {
     "category": "Productivity Tools",
