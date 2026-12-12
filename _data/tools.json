@@ -1320,6 +1320,14 @@
     "url": "https://www.metric-conversions.org/"
   },
   {
+    "category": "Calculator Tools",
+    "description": "Free concrete calculator for slabs, footings and columns. Shows cubic yards, bag counts and an estimate, not a formal quote.",
+    "featured": false,
+    "name": "CalcRuler",
+    "pricing": "Free",
+    "url": "https://calcruler.com/"
+  },
+  {
     "category": "Social Media Tools",
     "description": "Social media management platform to schedule posts, track performance and manage multiple accounts across networks from one simple dashboard.",
     "featured": false,
