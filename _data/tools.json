@@ -280,6 +280,14 @@
     "url": "https://www.calculator.net/"
   },
   {
+    "category": "Calculator Tools",
+    "description": "Free online calculators for paycheck, mortgage, loan, tax, math and PDF tools, with 2026 figures and instant results, no signup required.",
+    "featured": false,
+    "name": "EGTool",
+    "pricing": "Free",
+    "url": "https://egtool.net/"
+  },
+  {
     "category": "AI Chatbots",
     "description": "OpenAI's hugely popular AI chatbot for writing, coding, research, analysis and everyday questions in natural conversation.",
     "featured": false,
