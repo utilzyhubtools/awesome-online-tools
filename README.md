@@ -97,6 +97,7 @@ A curated directory of **160+ genuinely useful free online tools** — AI tools,
 - [CodeSandbox](https://codesandbox.io/) — Online development environment to build, share and collaborate on web applications directly from your browser. _Freemium_
 - [Can I Use](https://caniuse.com/) — Check browser support tables for HTML, CSS and JavaScript features across desktop and mobile browsers. _Free_
 - [Swagger](https://swagger.io/) — Standard tools to design, document and test APIs using the OpenAPI specification, used by development teams worldwide. _Freemium_
+- [Buidl Now!](https://buidlnow.com/) — Collection of free browser developer tools for formatting JSON, YAML, SQL and XML, decoding JWTs, hashing, cron parsing and UUID generation. _Free_
 
 ### PDF Tools
 
