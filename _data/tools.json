@@ -1399,4 +1399,13 @@
     "pricing": "Free",
     "url": "https://color.adobe.com/"
   }
+,
+  {
+    "category": "Calculator Tools",
+    "description": "Free destiny matrix chart, compatibility, personal year and karmic tail calculators. Runs in your browser, no sign-up, birth date never leaves your device.",
+    "featured": false,
+    "name": "Destiny Matrix Calculator",
+    "pricing": "Free",
+    "url": "https://freedestinymatrixcalculator.com"
+  }
 ]
