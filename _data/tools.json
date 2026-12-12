@@ -1176,6 +1176,14 @@
     "url": "https://swagger.io/"
   },
   {
+    "category": "Developer Tools",
+    "description": "32 browser-only developer utilities for JSON, regex, Base64, JWT, UUID, hashes, PDF merge and unit conversion, with no account and no upload.",
+    "featured": false,
+    "name": "AutoCat Dev Tools",
+    "pricing": "Free",
+    "url": "https://autocatsol.com/dev/"
+  },
+  {
     "category": "Design Tools",
     "description": "Virtual whiteboard for sketching hand-drawn style diagrams, wireframes and flowcharts with real-time collaboration.",
     "featured": false,
