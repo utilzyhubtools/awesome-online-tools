@@ -1216,6 +1216,14 @@
     "url": "https://letsenhance.io/"
   },
   {
+    "category": "Image Tools",
+    "description": "EcommercePix resizes, compresses, and prepares product photos for online stores, with editing done in the browser.",
+    "featured": false,
+    "name": "EcommercePix",
+    "pricing": "Freemium",
+    "url": "https://ecommercepix.com/"
+  },
+  {
     "category": "Video Tools",
     "description": "Audio and video editor that works like a document, with transcription, screen recording and AI voice tools.",
     "featured": false,
