@@ -1,5 +1,14 @@
 [
   {
+    "category": "Writing Tools",
+    "description": "Generate cursed, glitchy Zalgo-style Unicode text for free in your browser. Copy and paste anywhere, no sign-up.",
+    "featured": false,
+    "name": "Cursed Text Lab",
+    "pricing": "Free",
+    "url": "https://cursedtextlab.com/"
+  },
+
+  {
     "category": "Network Tools",
     "description": "Free internet speed test for download, upload, ping and jitter. No signup, runs in your browser.",
     "featured": true,
