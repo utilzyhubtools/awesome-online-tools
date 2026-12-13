@@ -206,5 +206,13 @@
     "name": "Simplify Radicals Calculator",
     "pricing": "Free",
     "url": "https://simplifyradicalscalculator.com/"
+  },
+  {
+    "name": "YToolkit",
+    "url": "https://ytoolkit.app/",
+    "description": "Free browser tools for YouTube creators, including channel analysis, tag generation, thumbnail helpers, and video, audio and image converters without signup.",
+    "category": "SEO Tools",
+    "pricing": "Free",
+    "featured": false
   }
 ]
