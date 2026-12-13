@@ -160,6 +160,14 @@
     "url": "https://payecalc.co.nz/"
   },
   {
+    "name": "MasFaz Wealth Calculators",
+    "url": "https://masajioppa.github.io/2026-wealth-fire-and-prop-trading-calculators/calculators/",
+    "description": "Free calculators for prop-firm position sizing, Coast FIRE, salary negotiation and local business marketing ROI, with formulas and worked examples shown.",
+    "category": "Finance Tools",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, beautify and validate JSON data online, free and private in your browser.",
     "featured": true,
