@@ -96,6 +96,14 @@
     "url": "https://picgrow.com/"
   },
   {
+    "name": "TinyGIF",
+    "url": "https://tinygif.app/",
+    "description": "Free browser-based GIF compressor, resizer, and emote tool for Discord, Twitch, Kick, Steam, and Slack. Processes files locally without uploading.",
+    "category": "Image Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Finance Tools",
     "description": "Work out a selling price that covers costs and marketplace fees and reaches a target margin.",
     "featured": false,
