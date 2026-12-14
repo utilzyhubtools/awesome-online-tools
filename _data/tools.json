@@ -216,6 +216,14 @@
     "url": "https://feecalculator.github.io/fee-calculator/"
   },
   {
+    "name": "AI Agent Approval Policy Builder",
+    "url": "https://agentsfinance.io/free-tools/ai-agent-approval-policy/",
+    "description": "Browser tool for finance teams: pick your ERP, processes and spending limits to get an AI agent approval matrix and a ready-to-paste prompt.",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
