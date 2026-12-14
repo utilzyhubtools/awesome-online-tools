@@ -328,6 +328,14 @@
     "url": "https://percentease.com/en/"
   },
   {
+    "name": "TI-84 Calculator Online",
+    "url": "https://ti84calculator.app/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free online TI-84 style graphing calculator for plotting functions, zeros, intersections, tables, statistics, regressions and matrices without signup.",
+    "featured": false
+  },
+  {
     "category": "Education Tools",
     "description": "Free exact radical simplifier for square and cube roots, showing step-by-step working and factor trees.",
     "featured": false,
