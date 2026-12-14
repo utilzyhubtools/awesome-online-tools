@@ -854,5 +854,13 @@
     "name": "TrueDraft CAD",
     "pricing": "Freemium",
     "url": "https://www.truedraftcad.com/"
+  },
+  {
+    "category": "Finance Tools",
+    "description": "Free car owner calculators for MPG, fuel cost, tire size, insurance, depreciation and fuel consumption, with practical ownership-cost guides.",
+    "featured": false,
+    "name": "Calc for Cars",
+    "pricing": "Free",
+    "url": "https://www.calcforcars.com"
   }
 ]
