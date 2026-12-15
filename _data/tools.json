@@ -1480,5 +1480,13 @@
     "description": "Checks public pages for titles, descriptions, canonical URLs, robots directives, headings and social-preview metadata without requiring an account.",
     "pricing": "Free",
     "featured": false
+  },
+    {
+    "name": "Free Calculators Hub",
+    "url": "https://freecalculatorshub1.blogspot.com/",
+    "category": "Calculator Tools",
+    "description": "Forty free online calculators for mortgage, EMI, BMI, calorie, pregnancy, salary, loan and gas mileage with instant printable results, no sign-up.",
+    "pricing": "Free",
+    "featured": false
   }
 ]
