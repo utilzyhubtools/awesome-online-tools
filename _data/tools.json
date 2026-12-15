@@ -1537,4 +1537,13 @@
     "pricing": "Free",
     "url": "https://trytoolz.com/content-decay-refresh-prioritizer/"
   }
+,
+  {
+    "category": "Education Tools",
+    "description": "Free student attendance tools: percentage, bunk and recovery calculators plus verified rules for 26 universities, no sign-up.",
+    "featured": false,
+    "name": "Attendance Calculator",
+    "pricing": "Free",
+    "url": "https://attendancecalculator.org"
+  }
 ]
