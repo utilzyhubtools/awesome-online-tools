@@ -288,6 +288,14 @@
     "url": "https://www.calcforcars.com"
   },
   {
+    "category": "Finance Tools",
+    "description": "Compare TRON Energy and Bandwidth rental quotes for USDT transfers and check the estimated cost of burning TRX.",
+    "featured": false,
+    "name": "TronixRent",
+    "pricing": "Freemium",
+    "url": "https://tronix.rent/"
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
