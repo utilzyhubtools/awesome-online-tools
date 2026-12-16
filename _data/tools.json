@@ -1536,5 +1536,13 @@
     "name": "Content Decay Refresh Prioritizer",
     "pricing": "Free",
     "url": "https://trytoolz.com/content-decay-refresh-prioritizer/"
+  },
+  {
+    "name": "Klakk Keyboard Sound Preview",
+    "url": "https://tryklakk.com/en/keyboard-sounds/",
+    "description": "Compare 14 keyboard sounds for free in your browser, with separate paid Windows and Mac apps available after a three-day trial.",
+    "category": "Audio Tools",
+    "pricing": "Free",
+    "featured": false
   }
 ]
