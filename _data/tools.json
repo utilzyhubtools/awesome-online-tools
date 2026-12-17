@@ -1193,6 +1193,14 @@
     "url": "https://practiceleaf.newideas.cc/"
   },
   {
+    "name": "NOVIP",
+    "url": "https://novip.site",
+    "description": "Chinese-language free toolbox for university students with about 100 browser tools for study, documents, images and campus life, no signup.",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Productivity Tools",
     "description": "Free browser tools for PDFs, images, text and Asia-focused calculators; no sign-up, files processed locally on your device.",
     "featured": false,
