@@ -2153,11 +2153,19 @@
     "pricing": "Free",
     "url": "https://sabmuft.in/"
   },
-    {
+  {
     "name": "ToolsOfWeb",
     "url": "https://www.toolsofweb.com",
     "description": "75 free browser-based tools for PDFs, images, text, developers and calculators, with no sign-up, watermarks or uploads.",
     "category": "Productivity Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "VPSRanker",
+    "url": "https://vpsranker.com/",
+    "description": "Compares public VPS hosting plans by 36-month total cost of ownership, including renewal hikes, IPv4 fees and contract lock-ins.",
+    "category": "Developer Tools",
     "pricing": "Free",
     "featured": false
   }
