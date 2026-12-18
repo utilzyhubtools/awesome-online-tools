@@ -2160,5 +2160,13 @@
     "category": "Productivity Tools",
     "pricing": "Free",
     "featured": false
-  }
+  },
+  {
+  "name": "FreeShiftCalendar",
+  "url": "https://freeshiftcalendar.com/",
+  "description": "Free browser rotating shift calendar generator for 2-2-3 Pitman, 4-on-4-off, DuPont and 24/48 Kelly patterns, with .ics export, printable PDF and family share links.",
+  "category": "Calculator Tools",
+  "pricing": "Free",
+  "featured": false
+}
 ]
