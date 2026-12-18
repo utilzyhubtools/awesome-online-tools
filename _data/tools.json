@@ -2160,5 +2160,6 @@
     "category": "Productivity Tools",
     "pricing": "Free",
     "featured": false
-  }
+  },
+  {"name":"Kodatools","url":"https://kodatools.com/","description":"Free localized payroll, tax, invoice calculators and developer tools for nine markets, no sign-up required.","category":"Finance Tools","pricing":"Free","featured":false}
 ]
