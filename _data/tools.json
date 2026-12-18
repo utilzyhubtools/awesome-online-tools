@@ -8,6 +8,14 @@
     "url": "https://devicetoolshed.com/webcam-test/"
   },
   {
+    "category": "Network Tools",
+    "description": "Free read-only network path checker for developers running local CLIs and coding agents: compares browser and terminal egress, IP type, ASN, WebRTC, timezone alignment.",
+    "featured": false,
+    "name": "CleanIP.cc",
+    "pricing": "Free",
+    "url": "https://cleanip.cc/"
+  },
+  {
     "name": "Tesla Wrap Gallery",
     "url": "https://teslawrap.io/design",
     "category": "Image Tools",
