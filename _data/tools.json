@@ -2681,4 +2681,13 @@
     "pricing": "Free",
     "featured": false
   }
+,
+  {
+    "name": "Grade Calculator",
+    "url": "https://grade.yiwen.loc.cc/",
+    "description": "Work out the final exam score you need, calculate GPA and weighted grades, and convert percentages to letter grades instantly in your browser.",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "featured": false
+  }
 ]
