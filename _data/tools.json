@@ -2283,6 +2283,14 @@
     "featured": false
   },
   {
+    "name": "LockerCheck",
+    "url": "https://lockerchecker.site/",
+    "description": "Free Fortnite locker value calculator: search a public cosmetic catalog and total recorded single-item V-Bucks prices, no Epic login required.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
