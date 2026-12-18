@@ -844,6 +844,14 @@
     "featured": false
   },
   {
+    "name": "GDPR Gard Policy & Document Generator",
+    "url": "https://gdprgard.eu/docs",
+    "description": "Free browser generator that creates GDPR privacy policies, AI acceptable-use policies, breach notifications and data subject request replies, with no sign-up.",
+    "category": "Writing Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Education Tools",
     "description": "Free random space object generator with 79 celestial profiles, daily puzzle, spin wheel and weight calculator. No signup required.",
     "featured": false,
