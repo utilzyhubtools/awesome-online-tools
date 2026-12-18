@@ -2681,4 +2681,13 @@
     "pricing": "Free",
     "featured": false
   }
+,
+  {
+    "name": "Battery Runtime Calculator",
+    "url": "https://battery.yiwen.loc.cc/",
+    "description": "Calculate how long a 12V battery lasts, convert amp-hours to watt-hours, and size batteries for fridges, CPAP, Starlink and trolling motors.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  }
 ]
