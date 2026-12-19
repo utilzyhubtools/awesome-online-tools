@@ -2811,6 +2811,14 @@
     "featured": false
   },
   {
+    "name": "KoraKit Schedule C Quarterly Tax Calculator",
+    "url": "https://lewis4800.github.io/feedgrid-mvp/small-business-quarterly-tax-calculator.html",
+    "description": "Estimates 2026 Schedule C self-employment, federal and state tax, then splits the balance into Q1-Q4 payments and a monthly reserve.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
