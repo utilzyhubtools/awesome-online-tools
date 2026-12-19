@@ -2283,7 +2283,15 @@
     "featured": false
   },
   {
-    "category": "Image Tools",
+    "name": "RoasTab",
+    "url": "https://roastab.com/",
+    "description": "Seven free browser calculators for break-even ROAS, ACOS, Shopify profit, contribution margin, CAC payback and wholesale pricing, no registration.,
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+{
+  "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
     "name": "SplitPhotos",
