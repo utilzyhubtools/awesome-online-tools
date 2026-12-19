@@ -1401,6 +1401,14 @@
     "featured": false
   },
   {
+    "name": "Guess the Animal Game",
+    "url": "https://guesstheanimalgame.com/",
+    "description": "Deduce the mystery animal across 365 species using taxonomic clade, diet, habitat, and sound clues directly in your browser.",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Productivity Tools",
     "description": "Free browser tools for PDFs, images, text and Asia-focused calculators; no sign-up, files processed locally on your device.",
     "featured": false,
