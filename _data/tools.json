@@ -3080,6 +3080,14 @@
     "featured": false
   },
   {
+    "category": "Social Media Tools",
+    "description": "Free browser-local video clipper that turns long MP4, WebM or MOV recordings into 9:16 Shorts, Reels and TikTok clips with no watermark.",
+    "featured": false,
+    "name": "aiclip",
+    "pricing": "Free",
+    "url": "https://clippingaifree.com/"
+  },
+  {
     "number": 240,
     "name": "Internal Link Opportunity Finder",
     "url": "https://trytoolz.com/internal-link-opportunity-finder/",

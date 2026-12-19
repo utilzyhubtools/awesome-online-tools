@@ -458,6 +458,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [StorySaver](https://storysaver.tech/) — Free browser tool that saves currently live public Instagram Story videos as MP4 and photos as JPG from a pasted link, no login or app. _Free_
 - [Social Booster Up Engagement Rate Calculator](https://socialboosterup.com/tools/engagement-rate-calculator/) — Calculate engagement rate from followers, average likes and average comments for Instagram, TikTok, YouTube or Facebook posts, free with no sign-up. _Free_
 - [Social Booster Up Shadowban Checker](https://socialboosterup.com/tools/shadowban-checker/) — Check whether a TikTok, Instagram, YouTube, Facebook or X account may be shadowbanned or reach-limited, free with no password required. _Free_
+- [aiclip](https://clippingaifree.com/) — Free browser-local video clipper that turns long MP4, WebM or MOV recordings into 9:16 Shorts, Reels and TikTok clips with no watermark. _Free_
 
 ### Audio Tools
 
