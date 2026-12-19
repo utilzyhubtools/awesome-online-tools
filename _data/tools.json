@@ -2283,6 +2283,14 @@
     "featured": false
   },
   {
+    "name": "Jyotish Observatory",
+    "url": "https://jyotish.tidyuse.com/",
+    "description": "English and Spanish Vedic birth chart calculator computing Rashi, Navamsha, Nakshatra, and Mahadasha via NASA JPL DE421 ephemeris, with optional paid reports.",
+    "category": "Calculator Tools",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
