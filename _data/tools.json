@@ -1,4 +1,13 @@
 [
+    {
+    "category": "Network Tools",
+    "description": "Check in real time whether 3,226+ websites, cloud providers, social networks, and gaming services are down, with live outage reports and browser tools.",
+    "featured": false,
+    "name": "IsDownNow",
+    "pricing": "Free",
+    "url": "https://isdownnow.com/"
+  },
+
   {
     "category": "Network Tools",
     "description": "Preview your webcam in your browser and verify that the camera works before joining a video call.",
