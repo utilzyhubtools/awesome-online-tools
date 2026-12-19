@@ -2811,6 +2811,14 @@
     "featured": false
   },
   {
+    "name": "KoraKit Renovation ROI & Contractor Bid Calculator",
+    "url": "https://lewis4800.github.io/feedgrid-mvp/home-renovation-roi-bid-calculator.html",
+    "description": "Compares three contractor bids with contingency, splits a renovation budget by room, and estimates cost per square foot and resale ROI.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
