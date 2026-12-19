@@ -3304,5 +3304,13 @@
     "category": "Image Tools",
     "pricing": "Freemium",
     "featured": false
+  },
+  {
+    "name": "PicToText",
+    "url": "https://pictotext.store",
+    "description": "Free private image-to-text OCR in your browser. No upload, no sign-up. 8 languages including Urdu, Arabic and Hindi.",
+    "category": "Writing Tools",
+    "pricing": "Free",
+    "featured": false
   }
 ]
