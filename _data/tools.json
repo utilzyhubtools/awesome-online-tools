@@ -1279,6 +1279,14 @@
     "featured": false
   },
   {
+    "name": "LabelTrim Pro",
+    "url": "https://labeltrim.deepfundai.com/",
+    "description": "Crop A4 and Letter shipping label PDFs into 4x6 thermal labels with SKU pick lists locally in your browser without uploads.",
+    "category": "PDF Tools",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
     "category": "Calculator Tools",
     "description": "Free Navy body composition and military fitness calculators with measurement guides and current official standards.",
     "featured": false,
