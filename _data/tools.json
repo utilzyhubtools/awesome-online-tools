@@ -1130,6 +1130,14 @@
     "category": "Developer Tools",
     "pricing": "Free",
     "featured": false
+},
+  {
+    "name": "LocRank Taiwan Wording Checker",
+    "url": "https://locrank.com/checker/",
+    "description": "Flags mainland China wording and simplified leftovers in Traditional Chinese copy, showing Taiwan wording fixes instantly, free without login.",
+    "category": "Developer Tools",
+    "pricing": "Freemium",
+    "featured": false
   },
   {
     "name": "Keyboard Tester by Agentic Keyboard Guide",
