@@ -3304,5 +3304,13 @@
     "category": "Image Tools",
     "pricing": "Freemium",
     "featured": false
+  },
+   {
+    "name": "ImageToolNest",
+    "url": "https://imagetoolnest.com",
+    "description": "Free browser-based image tools to compress to exact KB, convert, resize and prepare passport photos locally without uploads or sign-up.",
+    "category": "Image Tools",
+    "pricing": "Free",
+    "featured": false
   }
 ]
