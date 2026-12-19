@@ -3304,5 +3304,13 @@
     "category": "Image Tools",
     "pricing": "Freemium",
     "featured": false
+  },
+  {
+    "name": "Carbon Studio",
+    "url": "https://carbon.deepfundai.com/",
+    "description": "Prepare deterministic 1-bit thermal tattoo stencil previews, contour shading maps, transparent PNGs, and multi-page tiled PDFs locally in your browser.",
+    "category": "Image Tools",
+    "pricing": "Freemium",
+    "featured": false
   }
 ]
