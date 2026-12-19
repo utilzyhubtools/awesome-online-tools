@@ -3305,4 +3305,13 @@
     "pricing": "Freemium",
     "featured": false
   }
+,
+  {
+    "name": "KakobuyDrops Link Converter",
+    "url": "https://kakobuydrops.com/tools/link-converter/",
+    "description": "Convert Taobao, Weidian, and 1688 product links into links for 15 shopping agents, free in your browser.",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "featured": false
+  }
 ]
