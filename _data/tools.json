@@ -2464,6 +2464,14 @@
     "featured": false
   },
   {
+    "name": "StorageBites Duplicate Photo Finder",
+    "url": "https://storagebites.com/duplicate-photo-finder",
+    "description": "Scan up to 200,000 photos locally in your browser using SHA-256 hashing to find exact duplicates without uploading files.",
+    "category": "Image Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "SEO Tools",
     "description": "Free local SEO audit tool that scores your Google Business Profile and website, checks mobile speed, and lists your top five fixes.",
     "featured": false,
