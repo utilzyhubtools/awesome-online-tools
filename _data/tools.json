@@ -1047,6 +1047,14 @@
     "featured": false
   },
   {
+    "name": "ZeroInk",
+    "url": "https://zeroink.tidyuse.com/",
+    "description": "Client-side PDF and DOCX physical redaction and metadata sanitizer using local 300 DPI rasterization with zero uploads; 30 pages free.",
+    "category": "PDF Tools",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
     "category": "Calculator Tools",
     "description": "Free Navy body composition and military fitness calculators with measurement guides and current official standards.",
     "featured": false,
