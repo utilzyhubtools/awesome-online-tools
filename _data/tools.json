@@ -603,6 +603,14 @@
     "featured": false
   },
   {
+    "name": "Acquill Small Business Corporate Tax Calculator",
+    "url": "https://acquill.com/free-tools/corporate-tax-calculator",
+    "description": "Federal and provincial corporate tax for a Canadian-controlled private corporation in any province and year-end, prorating mid-year rate changes, with sources cited.",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
