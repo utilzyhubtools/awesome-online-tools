@@ -1401,6 +1401,14 @@
     "featured": false
   },
   {
+    "name": "Word Ladder",
+    "url": "https://getwordladder.com/",
+    "description": "Solve daily 4-to-8-letter word ladder puzzles and explore shortest paths with a browser-local BFS solver across 79,648 English words.",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Productivity Tools",
     "description": "Free browser tools for PDFs, images, text and Asia-focused calculators; no sign-up, files processed locally on your device.",
     "featured": false,
