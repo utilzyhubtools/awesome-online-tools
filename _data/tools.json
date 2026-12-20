@@ -3840,5 +3840,13 @@
     "name": "CatSafeCheck Universal Safety Lookup",
     "pricing": "Free",
     "url": "https://catsafecheck.com/tools/universal-lookup"
+  },
+  {
+    "name": "HomeCostCalcPro",
+    "url": "https://homecostcalcpro.com",
+    "description": "24 free home cost calculators for drywall, paint, flooring, tile, concrete, roofing, HVAC, and kitchen and bathroom remodels.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
   }
 ]
