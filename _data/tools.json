@@ -3840,5 +3840,13 @@
     "name": "CatSafeCheck Universal Safety Lookup",
     "pricing": "Free",
     "url": "https://catsafecheck.com/tools/universal-lookup"
+  },
+  {
+    "category": "Social Media Tools",
+    "description": "Download public Facebook videos, Reels, Stories and photos in available MP4 or audio formats without creating an account.",
+    "featured": false,
+    "name": "Face Book Downloader",
+    "pricing": "Free",
+    "url": "https://fbvideodown.net/"
   }
 ]
