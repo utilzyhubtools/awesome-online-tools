@@ -32,6 +32,14 @@
     "featured": false
   },
   {
+    "name": "DeviceSolved",
+    "url": "https://www.devicesolved.com",
+    "description": "Free browser device tests for microphone, webcam, keyboard, mouse, screen and touchscreen; tests run locally, no signup.",
+    "category": "Network Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "name": "Tesla Wrap Gallery",
     "url": "https://teslawrap.io/design",
     "category": "Image Tools",
