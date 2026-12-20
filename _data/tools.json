@@ -1,6 +1,6 @@
 [
   {
-    "category": "Network Tools",
+    "category": "Image Tools", "description": "Free open-source browser tools for screenshots, images, PDFs and QR codes. Runs locally, no uploads, no sign-up.", "featured": false, "name": "ShotEasy", "pricing": "Free", "url": "https://shoteasy.fun"}, {"category": "Network Tools",
     "description": "Preview your webcam in your browser and verify that the camera works before joining a video call.",
     "featured": false,
     "name": "Device Tool Shed Webcam Test",
