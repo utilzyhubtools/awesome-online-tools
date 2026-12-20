@@ -3282,6 +3282,14 @@
     "featured": false
   },
   {
+    "name": "PixApply Water Eject",
+    "url": "https://pixapply.com/uygulama/water-eject",
+    "description": "Ejects water trapped in phone or laptop speakers using calibrated 165 Hz sound in about 25 seconds.",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Convert iPhone HEIC photos to JPG free in your browser, no upload, with batch support and original quality options.",
     "featured": false,
