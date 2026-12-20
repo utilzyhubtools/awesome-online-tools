@@ -3226,6 +3226,14 @@
     "featured": false
   },
   {
+    "name": "PixApply Schumann Resonance",
+    "url": "https://pixapply.com/uygulama/schumann",
+    "description": "Live Schumann resonance monitor with 7.83 Hz tone, Tomsk spectrogram and Kp index, free in the browser.",
+    "category": "Audio Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Hindi Tools",
     "description": "Free Hinglish tools for India: background remover, photo enhancer, resume builder, GST invoice maker and passport photo maker, without signup or watermark.",
     "featured": false,
