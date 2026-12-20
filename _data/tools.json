@@ -827,6 +827,14 @@
     "url": "https://ai3dmesh.com"
   },
   {
+    "name": "PixApply YouTube Summarizer",
+    "url": "https://pixapply.com/uygulama/youtube-summarizer",
+    "description": "Free online tool that summarizes YouTube videos into concise notes and key points, no signup or install required.",
+    "category": "AI Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Writing Tools",
     "description": "Count words, compare text revisions, clean pasted text, and convert Unicode, Morse and binary in the browser without an account.",
     "featured": false,
