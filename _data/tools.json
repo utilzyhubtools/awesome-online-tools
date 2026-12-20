@@ -3051,6 +3051,14 @@
     "featured": false
   },
   {
+    "name": "NumberGauge",
+    "url": "https://numbergauge.com/",
+    "description": "Free browser-based calculators for automation payback, Zapier, Make, n8n and Pabbly cost, email marketing cost, email list value, SaaS LTV and affiliate profit.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
