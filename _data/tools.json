@@ -3840,5 +3840,13 @@
     "name": "CatSafeCheck Universal Safety Lookup",
     "pricing": "Free",
     "url": "https://catsafecheck.com/tools/universal-lookup"
-  }
+  },
+  {
+    "category": "Writing Tools",
+    "description": "Check text for plagiarism and see an originality score with matched sources.",
+    "featured": false,
+    "name": "Kitbly Plagiarism Checker",
+    "pricing": "Free",
+    "url": "https://kitbly.com/plagiarism-checker"
+    }
 ]
