@@ -3840,5 +3840,13 @@
     "name": "CatSafeCheck Universal Safety Lookup",
     "pricing": "Free",
     "url": "https://catsafecheck.com/tools/universal-lookup"
+  },
+  {
+    "category": "Education Tools",
+    "description": "Read the full Qur'an with translations, recitation audio, tafsir, and prayer times.",
+    "featured": false,
+    "name": "Quran Guides You",
+    "pricing": "Free",
+    "url": "https://quranguidesyou.cv/"
   }
 ]
