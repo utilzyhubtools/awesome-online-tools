@@ -4192,5 +4192,13 @@
     "name": "CatSafeCheck Universal Safety Lookup",
     "pricing": "Free",
     "url": "https://catsafecheck.com/tools/universal-lookup"
+  },
+    {
+    "category": "Calculator Tools",
+    "description": "Free home project calculators for paint, wallpaper, drywall, flooring, tile and insulation, with real package sizes, cost and printable shopping lists.",
+    "featured": false,
+    "name": "Measure Buy Build",
+    "pricing": "Free",
+    "url": "https://measurebuybuild.pages.dev/"
   }
 ]
