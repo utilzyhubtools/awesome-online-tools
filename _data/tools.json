@@ -2041,6 +2041,14 @@
     "url": "https://ytoolkit.app/"
   },
   {
+    "category": "Productivity Tools",
+    "description": "Free browser tools for PDF, image, text, file conversion and everyday tasks, with no signup required to start.",
+    "featured": false,
+    "name": "Trencada",
+    "pricing": "Free",
+    "url": "https://trencada.com/tools/"
+  },
+  {
     "number": 239,
     "name": "TryToolz",
     "url": "https://trytoolz.com/",
