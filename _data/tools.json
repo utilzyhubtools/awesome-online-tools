@@ -1519,6 +1519,14 @@
     "featured": false
   },
   {
+    "category": "PDF Tools",
+    "description": "Combine two or more PDF files into one document in the order you choose.",
+    "featured": false,
+    "name": "SJTools PDF Merger",
+    "pricing": "Free",
+    "url": "https://sjtools.pro/tools/pdf-merger"
+  },
+  {
     "category": "Calculator Tools",
     "description": "Free Navy body composition and military fitness calculators with measurement guides and current official standards.",
     "featured": false,
