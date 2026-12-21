@@ -4192,5 +4192,13 @@
     "name": "CatSafeCheck Universal Safety Lookup",
     "pricing": "Free",
     "url": "https://catsafecheck.com/tools/universal-lookup"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Free percentage change calculator with step-by-step formula and related percentage calculators for users in the USA.",
+    "featured": false,
+    "name": "CalculatorPercentChange.com",
+    "pricing": "Free",
+    "url": "https://calculatorpercentchange.com/"
   }
 ]
