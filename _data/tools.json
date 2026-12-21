@@ -3179,6 +3179,14 @@
     "url": "https://tools.cookie6.com"
   },
   {
+    "category": "Calculator Tools",
+    "description": "38 free pricing, profit and quote calculators for US service businesses, each showing cost breakdown, floor price, suggested quote and profit per hour.",
+    "featured": false,
+    "name": "Small Biz Pricing Tools",
+    "pricing": "Free",
+    "url": "https://dotorymook-studio.github.io/small-biz-pricing-tools/"
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
