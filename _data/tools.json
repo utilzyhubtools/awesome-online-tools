@@ -4042,6 +4042,14 @@
     "url": "https://trencada.com/tools/"
   },
   {
+    "category": "Productivity Tools",
+    "description": "Free browser tools for PDF, image, audio and video files plus calculators; files are processed in the browser, no sign-up or watermark.",
+    "featured": false,
+    "name": "Kadben",
+    "pricing": "Free",
+    "url": "https://kadben.com/"
+  },
+  {
     "category": "Image Tools",
     "description": "Convert iPhone HEIC photos to JPG free in your browser, no upload, with batch support and original quality options.",
     "featured": false,
