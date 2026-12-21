@@ -1519,6 +1519,14 @@
     "featured": false
   },
   {
+    "name": "PDFHANA",
+    "url": "https://pdfhana.com/en/",
+    "description": "Free PDF and file tools that run in the browser: merge, compress, convert HWP and Office files, OCR, with no uploads or sign-up.",
+    "category": "PDF Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Calculator Tools",
     "description": "Free Navy body composition and military fitness calculators with measurement guides and current official standards.",
     "featured": false,
