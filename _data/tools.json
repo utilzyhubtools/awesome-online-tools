@@ -3840,5 +3840,13 @@
     "name": "CatSafeCheck Universal Safety Lookup",
     "pricing": "Free",
     "url": "https://catsafecheck.com/tools/universal-lookup"
+  },
+  {
+    "name": "CalculatorsBlast",
+    "url": "https://calculatorsblast.com/",
+    "description": "15 free calculators covering health, finance, education, date and pregnancy topics, with formulas shown and support for 10 languages.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
   }
 ]
