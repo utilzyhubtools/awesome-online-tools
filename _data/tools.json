@@ -947,6 +947,14 @@
     "url": "https://counciltaxbandchecker.com/"
   },
   {
+    "name": "TrueHold Liquidation Price Calculator",
+    "url": "https://www.truehold.xyz/calculators/liquidation-price",
+    "description": "Shows where a leveraged crypto perp position gets liquidated from entry price, leverage and maintenance margin, with versions for Hyperliquid, Lighter, Binance and Bybit.",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
