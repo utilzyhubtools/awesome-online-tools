@@ -1652,8 +1652,9 @@
     "featured": false,
     "name": "PDFHANA",
     "pricing": "Free",
-    "url": "https://pdfhana.com/en/"
+    "url": "https://pdfhana.com/en/" }, { "name": "Smart Tools Hub", "url": "https://smart-tools-hub.online", "description": "66 free browser-based tools to merge, split, compress, convert and edit PDFs, generate QR codes and barcodes, convert images and more, with no file uploads.", "category": "PDF Tools", "pricing": "Freemium", "featured": false
   },
+  
   {
     "category": "Calculator Tools",
     "description": "Free Navy body composition and military fitness calculators with measurement guides and current official standards.",
