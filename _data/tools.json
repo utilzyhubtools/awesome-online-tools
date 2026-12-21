@@ -3738,6 +3738,14 @@
     "url": "https://spacebarclickerhub.com/"
   },
   {
+    "category": "Productivity Tools",
+    "description": "Free browser-based Shopify product CSV validator that checks for import issues and shows a line-by-line report, with files processed locally.",
+    "featured": false,
+    "name": "ShopDataFix",
+    "pricing": "Free",
+    "url": "https://shopdatafix.com/shopify-csv-validator/"
+  },
+  {
     "category": "Image Tools",
     "description": "Convert iPhone HEIC photos to JPG free in your browser, no upload, with batch support and original quality options.",
     "featured": false,
