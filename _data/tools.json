@@ -3840,5 +3840,13 @@
     "name": "CatSafeCheck Universal Safety Lookup",
     "pricing": "Free",
     "url": "https://catsafecheck.com/tools/universal-lookup"
+  },
+  {
+    "name": "StudioBatch Pro",
+    "url": "https://www.studiobatchpro.com",
+    "description": "Free online batch photo editor that fixes dark photos, removes backgrounds and shadows, converts formats, adds watermarks, and exports ZIP files without sign-up.",
+    "category": "Image Tools",
+    "pricing": "Free",
+    "featured": false
   }
 ]
