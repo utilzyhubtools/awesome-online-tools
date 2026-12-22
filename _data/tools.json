@@ -3387,6 +3387,14 @@
     "url": "https://pizzacalculator.online/"
   },
   {
+    "name": "Vendor Arrival Calculator",
+    "url": "https://willowform.willowform-support.workers.dev/vendor-arrival-calculator.html",
+    "description": "Works backwards from event start, setup, travel and buffer times to show event vendors when to leave and arrive.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
