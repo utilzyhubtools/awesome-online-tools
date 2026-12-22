@@ -3386,6 +3386,8 @@
     "pricing": "Free",
     "url": "https://pizzacalculator.online/"
   },
+  
+  
   {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
@@ -4192,5 +4194,14 @@
     "name": "CatSafeCheck Universal Safety Lookup",
     "pricing": "Free",
     "url": "https://catsafecheck.com/tools/universal-lookup"
+  }
+,
+  {
+    "category": "Calculator Tools",
+    "description": "Convert gold aana, bhori and pavan to grams with a Hindi table. Free, instant, no sign-up.",
+    "featured": false,
+    "name": "Aana to Gram Converter",
+    "pricing": "Free",
+    "url": "https://apnatools.co.in/aana-to-gram-converter/"
   }
 ]
