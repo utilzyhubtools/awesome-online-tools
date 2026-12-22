@@ -3387,6 +3387,14 @@
     "url": "https://pizzacalculator.online/"
   },
   {
+    "name": "EzResell",
+    "url": "https://ezresell.com",
+    "description": "Free fee and profit calculators for resellers selling on eBay, Poshmark, Etsy, Mercari, Depop, Vinted and Whatnot, without sign-up.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
