@@ -1027,6 +1027,14 @@
     "featured": false
   },
   {
+    "name": "NameCraft",
+    "url": "https://yjun-namecraft.pages.dev/",
+    "description": "AI naming studio that suggests ten names with meanings, style presets and YouTube, GitHub and .com availability links.",
+    "category": "AI Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Writing Tools",
     "description": "Count words, compare text revisions, clean pasted text, and convert Unicode, Morse and binary in the browser without an account.",
     "featured": false,
