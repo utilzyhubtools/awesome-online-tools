@@ -4192,5 +4192,13 @@
     "name": "CatSafeCheck Universal Safety Lookup",
     "pricing": "Free",
     "url": "https://catsafecheck.com/tools/universal-lookup"
+    },
+  {
+    "name": "WebToolkit Pro",
+    "url": "https://wtkpro.site/",
+    "description": "160 free privacy-first developer tools: formatters, converters, generators and validators running entirely in your browser.",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "featured": false
   }
 ]
