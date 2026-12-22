@@ -1654,6 +1654,14 @@
     "pricing": "Free",
     "url": "https://pdfhana.com/en/"
   },
+    {
+      "name": "GladDoc",
+      "url": "https://gladdoc.com/",
+      "description": "Free browser tools for PDF, image, QR code and everyday tasks, with no sign-up and files processed on your device.",
+      "category": "PDF Tools",
+      "pricing": "Free",
+      "featured": false
+    },
   {
     "category": "Calculator Tools",
     "description": "Free Navy body composition and military fitness calculators with measurement guides and current official standards.",
