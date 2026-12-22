@@ -4193,4 +4193,13 @@
     "pricing": "Free",
     "url": "https://catsafecheck.com/tools/universal-lookup"
   }
+,
+  {
+    "category": "Design Tools",
+    "description": "Turn your character into a matching emote pack, plus free browser tools to resize and animate emotes for Twitch, Kick, YouTube and Discord.",
+    "featured": false,
+    "name": "ImageBranch",
+    "pricing": "Freemium",
+    "url": "https://imagebranch.com/"
+  }
 ]
