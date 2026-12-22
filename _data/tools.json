@@ -4192,5 +4192,13 @@
     "name": "CatSafeCheck Universal Safety Lookup",
     "pricing": "Free",
     "url": "https://catsafecheck.com/tools/universal-lookup"
-  }
+  }，
+  {
+  "name": "FeeRateCalc",
+  "url": "https://feeratecalc.com/",
+  "description": "FeeRateCalc is a free marketplace fee calculator and seller profit calculator for comparing seller fees, net payouts, and reverse target-profit pricing.",
+  "category": "Finance Tools",
+  "pricing": "Free",
+  "featured": false
+}
 ]
