@@ -4192,5 +4192,13 @@
     "name": "CatSafeCheck Universal Safety Lookup",
     "pricing": "Free",
     "url": "https://catsafecheck.com/tools/universal-lookup"
+  },
+    {
+    "category": "Finance Tools",
+    "description": "Convert gross hourly, daily, weekly, monthly, or annual pay across eight periods, with optional unpaid holiday and vacation adjustments.",
+    "featured": false,
+    "name": "Salary Calculator",
+    "pricing": "Free",
+    "url": "https://salrycalculeter.com/"
   }
 ]
