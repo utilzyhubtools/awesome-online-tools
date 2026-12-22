@@ -4193,4 +4193,13 @@
     "pricing": "Free",
     "url": "https://catsafecheck.com/tools/universal-lookup"
   }
+,
+  {
+    "category": "Calculator Tools",
+    "description": "Free HVAC and plumbing calculators showing formulas, assumptions, named sources, installed-cost guides and sizing guidance for homeowners and trades.",
+    "featured": false,
+    "name": "TradeCalcly",
+    "pricing": "Free",
+    "url": "https://tradecalcly.com/"
+  }
 ]
