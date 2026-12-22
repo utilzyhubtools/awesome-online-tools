@@ -4192,5 +4192,13 @@
     "name": "CatSafeCheck Universal Safety Lookup",
     "pricing": "Free",
     "url": "https://catsafecheck.com/tools/universal-lookup"
+    },
+  {
+    "name": "TradeConvert",
+    "url": "https://tradeconvert.pro/",
+    "description": "Free trade calculators and unit converters for torque, pressure, lumber, conduit fill and more, with worked answers.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
   }
 ]
