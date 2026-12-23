@@ -4035,6 +4035,14 @@
     "featured": false
   },
   {
+    "name": "YardFigure",
+    "url": "https://yardfigure.netlify.app/",
+    "description": "Free construction calculators: cubic yard, fence, tile, paint, concrete, flooring, gravel, asphalt, wallpaper, deck and mulch, with material lists, waste allowance and cost estimates.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
