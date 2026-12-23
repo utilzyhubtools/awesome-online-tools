@@ -5040,5 +5040,13 @@
     "pricing": "Free",
     "description": "Free no-login browser tools for dog and cat parents, including printable lost-pet posters, feeding calculators, age charts and sourced food-safety guides.",
     "featured": false
+  },
+  {
+    "name": "PlanAutonomy",
+    "url": "https://planautonomy.com/en/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free backup-power planner that sizes portable power stations, batteries, solar panels and generators for outages, campervans and cabins. No sign-up.",
+    "featured": false
   }
 ]
