@@ -5041,4 +5041,13 @@
     "description": "Free no-login browser tools for dog and cat parents, including printable lost-pet posters, feeding calculators, age charts and sourced food-safety guides.",
     "featured": false
   }
+,
+  {
+    "name": "SavePop",
+    "url": "https://savepop.app",
+    "category": "Social Media Tools",
+    "pricing": "Free",
+    "description": "Free online downloader to save public videos from eleven platforms in SD, HD, or MP3 where available, without login.",
+    "featured": false
+  }
 ]
