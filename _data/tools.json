@@ -4035,6 +4035,14 @@
     "featured": false
   },
   {
+    "name": "Landed Cost & Duty Estimator",
+    "url": "https://blinkshift.net/landed-cost-duty-estimator/",
+    "description": "Cross-border landed cost calculator estimating customs duties, import taxes, freight and total landed cost per unit for importers.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
