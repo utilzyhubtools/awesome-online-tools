@@ -5040,5 +5040,13 @@
     "pricing": "Free",
     "description": "Free no-login browser tools for dog and cat parents, including printable lost-pet posters, feeding calculators, age charts and sourced food-safety guides.",
     "featured": false
+  },
+  {
+    "name": "Docformly Tip Calculator",
+    "url": "https://docformly.com/tip-calculator/",
+    "description": "Free tip calculator: enter bill and tip percentage, split between people, see tip, total and each share, with worked examples.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
   }
 ]
