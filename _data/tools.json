@@ -4035,6 +4035,14 @@
     "featured": false
   },
   {
+    "name": "EEI & ITN Filing Checker",
+    "url": "https://blinkshift.net/do-i-need-to-file-eei/",
+    "description": "US export compliance checker that shows whether a shipment needs EEI filing in AESDirect for an ITN or qualifies for an FTR exemption.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
