@@ -40,6 +40,14 @@
     "url": "https://www.getnetworkhaven.com"
   },
   {
+    "name": "Nexus Shell SSH Tunnel Command Builder",
+    "url": "https://nexusshell.app/en/tools/ssh-tunnel-command-builder/",
+    "description": "Build an SSH local forwarding command and check client connection settings for PostgreSQL, MySQL, Redis or a web service.",
+    "category": "Network Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "name": "Tesla Wrap Gallery",
     "url": "https://teslawrap.io/design",
     "category": "Image Tools",
