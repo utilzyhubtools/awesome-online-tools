@@ -1011,6 +1011,14 @@
     "featured": false
   },
   {
+    "name": "Sidechair Pine Editor",
+    "url": "https://sidechair.trading/pine",
+    "description": "Write Pine Script strategies in the browser, backtest them on market data and read the strategy report.",
+    "category": "Finance Tools",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
