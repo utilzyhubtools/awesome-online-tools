@@ -4035,6 +4035,14 @@
     "featured": false
   },
   {
+    "name": "Air Freight Volumetric Weight Calculator",
+    "url": "https://blinkshift.net/air-freight-volumetric-weight-calculator/",
+    "description": "Air cargo chargeable weight calculator comparing actual weight against IATA volumetric (DIM) weight across dimensions and units.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
