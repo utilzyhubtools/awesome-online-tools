@@ -4035,6 +4035,14 @@
     "featured": false
   },
   {
+    "name": "Cake Pricing Calculator",
+    "url": "https://cakepricingcalculators.com",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free calculators for home bakers to price cakes, cookies and cupcakes, plus sourdough and pizza dough calculators.",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
