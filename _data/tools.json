@@ -5665,4 +5665,13 @@
     "description": "Free no-login browser tools for dog and cat parents, including printable lost-pet posters, feeding calculators, age charts and sourced food-safety guides.",
     "featured": false
   }
+,
+  {
+    "name": "E-Card Maker",
+    "url": "https://huain12.github.io/ecard-maker/",
+    "category": "Design Tools",
+    "pricing": "Free",
+    "description": "Create animated greeting cards free in your browser from 115 templates across 23 categories including birthday, anniversary, wedding, Eid and Christmas. No sign-up required.",
+    "featured": false
+  }
 ]
