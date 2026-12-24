@@ -1163,6 +1163,14 @@
     "featured": false
   },
   {
+    "name": "Mapline Ops Sales Tax Economic Nexus CSV Analyzer",
+    "url": "https://maplineops-nexus-analyzer.pages.dev/",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Checks Shopify, Amazon, Stripe and WooCommerce order CSVs against state economic nexus thresholds for all 50 states and DC, in the browser.",
+    "featured": false
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
