@@ -1163,6 +1163,14 @@
     "featured": false
   },
   {
+    "name": "UK Self-Employed Income and Expenses Tool",
+    "url": "https://traqxsoftware.com/self-employed-income-and-expenses-spreadsheet",
+    "description": "Add up UK self-employed sales and costs under HMRC headings, with matching SA103S box numbers and CSV download. Runs in the browser.",
+    "category": "Finance Tools",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
