@@ -5040,5 +5040,29 @@
     "pricing": "Free",
     "description": "Free no-login browser tools for dog and cat parents, including printable lost-pet posters, feeding calculators, age charts and sourced food-safety guides.",
     "featured": false
+  },
+  {
+    "name": "WheelYesNo Coin Flip",
+    "url": "https://wheelyesno.com/coin-flip/",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Flip a virtual coin for heads or tails, with counts, streaks, flip history and best of 3, 5 or 7 matches.",
+    "featured": false
+  },
+  {
+    "name": "WheelYesNo Team Generator",
+    "url": "https://wheelyesno.com/team-generator/",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Split a list of names into random teams or groups, with keep-apart pairs, skill balancing and reshuffle in one click.",
+    "featured": false
+  },
+  {
+    "name": "WheelYesNo Spin the Wheel",
+    "url": "https://wheelyesno.com/spin-the-wheel/",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Add up to 24 entries, set weights, and spin to pick a winner, with elimination rounds and a fairness test.",
+    "featured": false
   }
 ]
