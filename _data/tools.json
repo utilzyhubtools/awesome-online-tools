@@ -5665,4 +5665,12 @@
     "description": "Free no-login browser tools for dog and cat parents, including printable lost-pet posters, feeding calculators, age charts and sourced food-safety guides.",
     "featured": false
   }
-]
+,
+  {
+    "name": "DeviceUtils",
+    "url": "https://deviceutils.com/",
+    "description": "Free, zero-tracking, client-side browser suite with 24 hardware diagnostic tools for testing monitors, mice, keyboards, webcams, microphones, and speakers.",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "featured": false
+  }]
