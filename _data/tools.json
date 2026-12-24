@@ -5665,4 +5665,13 @@
     "description": "Free no-login browser tools for dog and cat parents, including printable lost-pet posters, feeding calculators, age charts and sourced food-safety guides.",
     "featured": false
   }
+,
+  {
+    "name": "Birthday Card Maker",
+    "url": "https://huain12.github.io/birthday-card-maker/",
+    "category": "Design Tools",
+    "pricing": "Free",
+    "description": "Create personalized birthday and congratulations cards with a name, message and photo, then download or share them.",
+    "featured": false
+  }
 ]
