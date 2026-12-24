@@ -4035,6 +4035,15 @@
     "featured": false
   },
   {
+    "name": "ProjectCalcKit",
+    "url": "https://projectcalckit.com/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free construction calculators for concrete, flooring, fencing, roofing and paint, with formulas and worked examples for home projects.",
+    "featured": false
+  },
+  
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
