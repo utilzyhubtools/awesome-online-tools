@@ -5665,4 +5665,13 @@
     "description": "Free no-login browser tools for dog and cat parents, including printable lost-pet posters, feeding calculators, age charts and sourced food-safety guides.",
     "featured": false
   }
+,
+  {
+    "name": "Signature Generator Pro",
+    "url": "https://huain12.github.io/signature-maker/",
+    "category": "Design Tools",
+    "pricing": "Free",
+    "description": "Create a handwritten-style signature online, customize its color and size, then download it as a PNG image.",
+    "featured": false
+  }
 ]
