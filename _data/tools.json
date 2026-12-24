@@ -5026,6 +5026,14 @@
     "featured": false
   },
   {
+    "name": "XGC Image Compressor",
+    "url": "https://xgc.ai/tools/image-compressor/",
+    "category": "Image Tools",
+    "pricing": "Free",
+    "description": "Compress JPG, PNG and WebP images to a target size such as 200 KB or 1 MB in the browser, with no upload or sign-in.",
+    "featured": false
+  },
+  {
     "category": "Pets / Animal Care",
     "description": "Check whether foods, houseplants, essential oils and household products are safe or toxic for cats.",
     "featured": false,
