@@ -1163,6 +1163,14 @@
     "featured": false
   },
   {
+    "name": "UK Rental Income and Expenses Tool",
+    "url": "https://traqxsoftware.com/rental-income-and-expenses-spreadsheet",
+    "description": "Add up a UK landlord's rent and costs under HMRC headings, with matching SA105 box numbers and CSV download. Runs in the browser.",
+    "category": "Finance Tools",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
