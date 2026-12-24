@@ -1075,6 +1075,14 @@
     "featured": false
   },
   {
+    "name": "ezyupi UPI QR Code Generator",
+    "url": "https://ezyupi.com/",
+    "description": "Turns a UPI ID into a printable payment QR code in the browser, with optional fixed amount and note, for small shops in India.",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
