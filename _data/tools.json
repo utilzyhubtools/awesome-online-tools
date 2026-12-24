@@ -2223,6 +2223,14 @@
     "featured": false
   },
   {
+    "name": "LabelPDF",
+    "url": "https://labelpdf.app/",
+    "category": "PDF Tools",
+    "pricing": "Free",
+    "description": "Create millimeter-accurate vector PDF labels, Avery-compatible sheets, 4x6 thermal shipping labels, Excel batch mailers, and Amazon FNSKU barcodes locally with zero login.",
+    "featured": false
+  },
+  {
     "category": "Calculator Tools",
     "description": "Free Navy body composition and military fitness calculators with measurement guides and current official standards.",
     "featured": false,
