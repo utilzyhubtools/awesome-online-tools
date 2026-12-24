@@ -1983,6 +1983,14 @@
     "featured": false
   },
   {
+        "name": "PdfWeave",
+        "url": "https://pdfweave.aicrawl.de",
+    "category": "PDF Tools",
+    "pricing": "Free",
+        "description": "Free PDF tools that run entirely in your browser to merge, split, compress and convert files, which never leave your device.",
+    "featured": false
+  },
+  {
     "category": "Calculator Tools",
     "description": "Free Navy body composition and military fitness calculators with measurement guides and current official standards.",
     "featured": false,
