@@ -1163,6 +1163,14 @@
     "featured": false
   },
   {
+    "name": "Mapline Ops Parcel DIM-Weight Auditor",
+    "url": "https://maplineops-parcel-auditor.pages.dev/",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Audits UPS, FedEx, USPS, ShipStation and Pirate Ship invoice CSVs in the browser for dimensional-weight adjustments, surcharge spikes and duplicate tracking charges.",
+    "featured": false
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
