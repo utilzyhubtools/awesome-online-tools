@@ -5665,4 +5665,13 @@
     "description": "Free no-login browser tools for dog and cat parents, including printable lost-pet posters, feeding calculators, age charts and sourced food-safety guides.",
     "featured": false
   }
+,
+  {
+    "name": "Pixel Tools Hub",
+    "url": "https://huain12.github.io/pixel-tools/",
+    "category": "Image Tools",
+    "pricing": "Free",
+    "description": "Free browser-based image and design tools to resize, compress, convert, crop and edit images without uploading files.",
+    "featured": false
+  }
 ]
