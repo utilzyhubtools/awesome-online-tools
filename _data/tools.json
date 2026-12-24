@@ -5665,4 +5665,13 @@
     "description": "Free no-login browser tools for dog and cat parents, including printable lost-pet posters, feeding calculators, age charts and sourced food-safety guides.",
     "featured": false
   }
+,
+  {
+    "name": "Fix My Speaker",
+    "url": "https://huain12.github.io/fix-my-speaker/",
+    "category": "Audio Tools",
+    "pricing": "Free",
+    "description": "Play speaker cleaning, water eject, stereo, bass, sweep and tone generator sounds free in your browser, no sign-up required.",
+    "featured": false
+  }
 ]
