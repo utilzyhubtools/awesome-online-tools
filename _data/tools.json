@@ -1468,6 +1468,14 @@
     "featured": false
   },
   {
+    "name":"NameForge",
+    "url":"https://names.aicrawl.de",
+    "category": "Writing Tools",
+    "pricing": "Free",
+        "description": "Free full-name generator from real SSA 1880-2025 baby-name data and Census 2020 surnames, by era, style, meaning, origin and letter.",
+    "featured": false
+  },
+  {
     "category": "Education Tools",
     "description": "Free random space object generator with 79 celestial profiles, daily puzzle, spin wheel and weight calculator. No signup required.",
     "featured": false,
