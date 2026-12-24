@@ -4035,6 +4035,14 @@
     "featured": false
   },
   {
+    "name": "ExoChat NPS Calculator",
+    "url": "https://exo-chat.com/nps-calculator/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Calculates Net Promoter Score with a confidence interval from pasted scores or counts and checks whether a change between two surveys is real.",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
