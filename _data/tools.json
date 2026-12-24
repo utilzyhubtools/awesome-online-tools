@@ -5665,4 +5665,13 @@
     "description": "Free no-login browser tools for dog and cat parents, including printable lost-pet posters, feeding calculators, age charts and sourced food-safety guides.",
     "featured": false
   }
+,
+  {
+    "name": "Bold Text Generator",
+    "url": "https://huain12.github.io/bold-text-generator/",
+    "category": "Writing Tools",
+    "pricing": "Free",
+    "description": "Convert plain text into bold and other Unicode styles, then copy and paste them anywhere online.",
+    "featured": false
+  }
 ]
