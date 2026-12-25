@@ -5672,5 +5672,13 @@
     "pricing": "Free",
     "description": "Free no-login browser tools for dog and cat parents, including printable lost-pet posters, feeding calculators, age charts and sourced food-safety guides.",
     "featured": false
+  },
+  {
+    "name": "Otterhop — The Daily Skip",
+    "url": "https://otterhopgame.com/",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "description": "Free browser word-skipping trivia game: type the longest valid answer across 7 daily timed rounds or Unlimited Practice in 5 curated knowledge packs with forgiving fuzzy spelling.",
+    "featured": false
   }
 ]
