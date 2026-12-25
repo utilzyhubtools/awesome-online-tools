@@ -5672,5 +5672,13 @@
     "pricing": "Free",
     "description": "Free no-login browser tools for dog and cat parents, including printable lost-pet posters, feeding calculators, age charts and sourced food-safety guides.",
     "featured": false
+  },
+  {
+    "name": "PlotBed Studio",
+    "url": "https://plot.deepfundai.com/",
+    "description": "Browser-only tool that converts SVGs and Hershey fonts into zero-heat pen-plotter G-code with Z+15mm dry-run and safety zone checks for 3D printers.",
+    "category": "Design Tools",
+    "pricing": "Free",
+    "featured": false
   }
 ]
