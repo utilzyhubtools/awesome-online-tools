@@ -2223,6 +2223,14 @@
     "featured": false
   },
   {
+    "name": "CECO PDF",
+    "url": "https://cecopdf.com/",
+    "description": "Replaces a wrong word in a PDF or scan in the document's own font, then compares every page to confirm nothing else changed.",
+    "category": "PDF Tools",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
     "category": "Calculator Tools",
     "description": "Free Navy body composition and military fitness calculators with measurement guides and current official standards.",
     "featured": false,
