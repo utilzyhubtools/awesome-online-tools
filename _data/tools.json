@@ -4555,6 +4555,14 @@
     "featured": false
   },
   {
+    "name": "PrintCost",
+    "url": "https://printcost.cloudroom.page/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free 3D print cost calculator for filament, electricity, machine wear, labor, failed prints and marketplace fees, with a pricing guide.",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
