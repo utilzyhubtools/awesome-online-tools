@@ -1924,6 +1924,14 @@
     "featured": false
   },
   {
+    "name": "Number Base Converter",
+    "url": "https://base-converter.com/",
+    "description": "Convert integers between binary, decimal and hexadecimal in your browser, with exact results for numbers larger than 64 bits and no sign-up.",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "name": "Filenoodle",
     "url": "https://filenoodle.com/",
     "description": "Free browser-based tools to merge, compress, split, convert and sign PDFs, edit images and handle everyday file tasks, with no uploads, account or ads.",
