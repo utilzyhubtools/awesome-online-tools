@@ -1596,6 +1596,14 @@
     "featured": false
   },
   {
+    "name": "Web2MD Text to Markdown",
+    "url": "https://web2md.org/text-to-markdown",
+    "category": "Writing Tools",
+    "pricing": "Free",
+    "description": "Paste plain text, rich text or HTML from Docs, Word or a webpage and get clean Markdown to copy or download as a .md file.",
+    "featured": false
+  },
+  {
     "category": "Education Tools",
     "description": "Free random space object generator with 79 celestial profiles, daily puzzle, spin wheel and weight calculator. No signup required.",
     "featured": false,
