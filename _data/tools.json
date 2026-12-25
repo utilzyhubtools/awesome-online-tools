@@ -4555,6 +4555,14 @@
     "featured": false
   },
   {
+    "name": "Pixels to Inches Converter",
+    "url": "https://pixels-to-inches-converter.com/",
+    "description": "Convert pixels to inches, centimetres or millimetres at a chosen PPI, work out pixels for a print size, and calculate screen pixel density.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
