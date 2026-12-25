@@ -1163,6 +1163,14 @@
     "featured": false
   },
   {
+    "name": "Paycheck50",
+    "url": "https://paycheck50.com/",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Paycheck calculators for all 50 US states: take-home pay after federal and state taxes, plus hourly, overtime and bonus calculators.",
+    "featured": false
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
