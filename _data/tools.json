@@ -5170,6 +5170,14 @@
     "featured": false
   },
   {
+    "name": "SemitoneDock WAV Pitch Changer",
+    "url": "https://semitonedock.com/",
+    "description": "Change the pitch of a 16-bit WAV file by whole semitones in your browser without changing its duration; a separate page transposes chords.",
+    "category": "Audio Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Hindi Tools",
     "description": "Free Hinglish tools for India: background remover, photo enhancer, resume builder, GST invoice maker and passport photo maker, without signup or watermark.",
     "featured": false,
