@@ -56,6 +56,22 @@
     "featured": false
   },
   {
+    "name": "DMARC-Check",
+    "url": "https://dmarc.moersbergerit.de/",
+    "category": "Network Tools",
+    "pricing": "Free",
+    "description": "Inspect live SPF, DKIM, and DMARC DNS records for any domain directly in the browser with clear policy explanations and no sign-up.",
+    "featured": false
+  },
+  {
+    "name": "Doviren",
+    "url": "https://hub.piccalc.com/",
+    "category": "Network Tools",
+    "pricing": "Free",
+    "description": "Free browser tools for IP and DNS lookup, WebRTC checks, calculators, converters and generators, with input processed locally and no sign-up required.",
+    "featured": false
+  },
+  {
     "name": "Tesla Wrap Gallery",
     "url": "https://teslawrap.io/design",
     "category": "Image Tools",
@@ -637,7 +653,7 @@
   {
     "name": "RemodelPriceCalculator",
     "url": "https://remodelpricecalculator.com",
-    "description": "Free home remodel cost calculators for bathroom, kitchen and roofing projects, priced with US labor data by state.",
+    "description": "Free calculators for remodels, system replacements, closing costs, moving, rent vs buy and weddings, priced with US labor data by state.",
     "category": "Finance Tools",
     "pricing": "Free",
     "featured": false
@@ -1075,6 +1091,86 @@
     "featured": false
   },
   {
+    "name": "Time Card Calculator",
+    "url": "https://timecardcalculator.cc/",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Calculate work hours, unpaid breaks, overtime and estimated gross pay from clock-in and clock-out times, with printable time cards and CSV export.",
+    "featured": false
+  },
+  {
+    "name": "MoersbergerIT GiroCode Generator",
+    "url": "https://www.moersbergerit.de/girocode-generator/",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Free browser-based EPC QR (GiroCode) generator for SEPA bank transfers with IBAN validation, PNG and SVG export, running locally without uploads.",
+    "featured": false
+  },
+  {
+    "name": "Overdue Invoice Email Generator",
+    "url": "https://bizgoat.io/tools/overdue-invoice-email",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Writes a polite overdue invoice email for four stages, from a friendly nudge on the due date to a final notice.",
+    "featured": false
+  },
+  {
+    "name": "FacturSeal 2027 ZUGFeRD, XRechnung & Peppol UBL Validator",
+    "url": "https://facturseal.newideas.cc/tools/zugferd-xrechnung-validator-2027/",
+    "category": "Finance Tools",
+    "pricing": "Freemium",
+    "description": "Browser-local validator for ZUGFeRD PDF/A-3, XRechnung XML, and Peppol UBL checking Germany 2027 mandate, cent math, and Leitweg-ID errors.",
+    "featured": false
+  },
+  {
+    "name": "Salary Tax Calculator",
+    "url": "https://salarytaxcalculator.org/",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Estimate U.S. take-home pay from salary or hourly wages with federal, FICA, and state taxes plus pre-tax 401(k) deductions.",
+    "featured": false
+  },
+  {
+    "name": "Invoice Chasers — Late Invoice Interest Calculator",
+    "url": "https://invoicechasers.co.uk/calculator/",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Free UK calculator for overdue business invoices: enter amount and due date to get fixed recovery fee plus statutory interest instantly.",
+    "featured": false
+  },
+  {
+    "name": "Refinance Break-Even Calculator",
+    "url": "https://z-ax.com/loancalc/refinance-break-even-calculator/",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Compares current and new loan payments from balance, rates, terms and closing costs, showing monthly saving, total interest change and break-even month.",
+    "featured": false
+  },
+  {
+    "name": "LendMath",
+    "url": "https://home.saoo.me/",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Free mortgage, loan, credit card and currency calculators with amortization schedules and payoff comparisons, in English and Chinese, no sign-up required.",
+    "featured": false
+  },
+  {
+    "name": "ezyupi UPI QR Code Generator",
+    "url": "https://ezyupi.com/",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Turns a UPI ID into a printable payment QR code in the browser, with optional fixed amount and note, for small shops in India.",
+    "featured": false
+  },
+  {
+    "name": "UPI QR Generator",
+    "url": "https://noor-infotech.github.io/upi-qr-generator/",
+    "description": "Generate UPI QR codes and payment links in your browser with PNG download, WhatsApp share and printable counter poster, no sign-up.",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
@@ -1200,6 +1296,22 @@
     "category": "AI Tools",
     "pricing": "Freemium",
     "description": "AI translator for 65+ languages with tone control, voice playback and layout-preserving PDF, Markdown and TXT file translation.",
+    "featured": false
+  },
+  {
+    "name": "1sec.tools AI Cost Calculator",
+    "url": "https://1sec.tools/tools/ai-cost-calculator",
+    "category": "AI Tools",
+    "pricing": "Free",
+    "description": "Estimate prompt tokens and compare API costs across current LLM models in your browser, with editable prices and caching rates.",
+    "featured": false
+  },
+  {
+    "name": "AI Watermark Remover",
+    "url": "https://sora2watermarkremover.net/",
+    "category": "AI Tools",
+    "pricing": "Freemium",
+    "description": "Remove watermarks, logos and text overlays from videos, images and GIFs with AI; limited free image attempts, video processing needs sign-in and credits.",
     "featured": false
   },
   {
@@ -1468,6 +1580,22 @@
     "featured": false
   },
   {
+    "name": "OpenMeWhen",
+    "url": "https://openmewhen.app/",
+    "category": "Writing Tools",
+    "pricing": "Freemium",
+    "description": "Write up to six Open When letters for free and share them in one link without creating an account.",
+    "featured": false
+  },
+  {
+    "name": "NameForge",
+    "url": "https://names.aicrawl.de",
+    "category": "Writing Tools",
+    "pricing": "Free",
+    "description": "Free full-name generator from real SSA 1880-2025 baby-name data and Census 2020 surnames, by era, style, meaning, origin and letter.",
+    "featured": false
+  },
+  {
     "category": "Education Tools",
     "description": "Free random space object generator with 79 celestial profiles, daily puzzle, spin wheel and weight calculator. No signup required.",
     "featured": false,
@@ -1481,7 +1609,7 @@
     "featured": false,
     "name": "Buidl Now!",
     "pricing": "Free",
-    "url": "https://buidlnow.com/"
+    "url": "https://buidl.pzza.works/"
   },
   {
     "category": "Developer Tools",
@@ -1748,6 +1876,62 @@
     "featured": false
   },
   {
+    "name": "SVGTools",
+    "url": "https://svgtools.org/",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "description": "Compress, convert, crop and inspect SVG files, adapt icon colors for dark mode, and prepare web assets directly in your browser.",
+    "featured": false
+  },
+  {
+    "name": "Zetrenoid",
+    "url": "https://zetrenoid.com/",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "description": "Privacy-first browser tools for CSV, Excel, JSONL, Parquet and SQLite files: clean, validate, merge, split, view and convert without signup.",
+    "featured": false
+  },
+  {
+    "name": "SealedInbox",
+    "url": "https://sealedinbox.eu/en/",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "description": "Create temporary disposable email inboxes for software testing, QA workflows and privacy protection, with verification codes highlighted, without registration.",
+    "featured": false
+  },
+  {
+    "name": "Mailcheck",
+    "url": "https://mailcheck.moersbergerit.de/en/",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "description": "Check whether an email address belongs to a disposable or alias service using syntax, live MX records, and curated blocklists without storing addresses.",
+    "featured": false
+  },
+  {
+    "name": "Site Access Check",
+    "url": "https://siteaccesscheck.com/",
+    "category": "Developer Tools",
+    "pricing": "Freemium",
+    "description": "Scan a webpage for WCAG 2.2 accessibility violations by severity free; full per-element reports and weekly monitoring are paid.",
+    "featured": false
+  },
+  {
+    "name": "PwdFortress Password CSV Converter",
+    "url": "https://www.pwdfortress.com/en/tools/password-csv-converter",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "description": "Convert password-manager CSV exports between common formats in your browser, flagging reused and weak passwords without uploading the file.",
+    "featured": false
+  },
+  {
+    "name": "Screen Test by ToolsOfWeb",
+    "url": "https://www.toolsofweb.com/tools/dev/screen-test",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "description": "Check screen resolution, PPI and measured refresh rate, with dead-pixel, backlight-bleed and banding patterns plus a copyable verdict report, no signup.",
+    "featured": false
+  },
+  {
     "name": "Filenoodle",
     "url": "https://filenoodle.com/",
     "description": "Free browser-based tools to merge, compress, split, convert and sign PDFs, edit images and handle everyday file tasks, with no uploads, account or ads.",
@@ -1980,6 +2164,70 @@
     "category": "PDF Tools",
     "pricing": "Free",
     "description": "Detect and remove blank pages from PDFs in your browser without uploading files or creating an account.",
+    "featured": false
+  },
+  {
+    "name": "PDFFields",
+    "url": "https://www.pdffields.com/",
+    "category": "PDF Tools",
+    "pricing": "Freemium",
+    "description": "Build fillable PDF forms, fill and sign documents, permanently redact sensitive text, and extract tables to Excel or QuickBooks in your browser.",
+    "featured": false
+  },
+  {
+    "name": "ToolNest PDF Tools",
+    "url": "https://www.toolnestutility.com/#pdf-tools",
+    "category": "PDF Tools",
+    "pricing": "Free",
+    "description": "Free online PDF tools to merge, split, rotate, compress, watermark, extract pages and convert PDF documents directly in your browser.",
+    "featured": false
+  },
+  {
+    "name": "PDF Smart Kit - Add Page Numbers",
+    "url": "https://pdfsmartkit.org/add-page-numbers",
+    "category": "PDF Tools",
+    "pricing": "Free",
+    "description": "Stamp clean page numbers on PDFs in your browser with Roman, letter, or Arabic numbering styles, without uploading your files.",
+    "featured": false
+  },
+  {
+    "name": "PDF Smart Kit - Crop PDF",
+    "url": "https://pdfsmartkit.org/crop-pdf",
+    "category": "PDF Tools",
+    "pricing": "Free",
+    "description": "Crop PDF pages in your browser to trim margins and scanner edges precisely, without uploading files or creating an account.",
+    "featured": false
+  },
+  {
+    "name": "Toolesh PDF Splitter",
+    "url": "https://toolesh.com/pdf-splitter/",
+    "category": "PDF Tools",
+    "pricing": "Free",
+    "description": "Split a PDF in your browser by page ranges, selected pages or separate files, free with no signup or uploads.",
+    "featured": false
+  },
+  {
+    "name": "VellumSign",
+    "url": "https://apps.newideas.cc/vellum-sign/",
+    "category": "PDF Tools",
+    "pricing": "Freemium",
+    "description": "Draw a fountain-pen signature and download a transparent PNG locally in your browser, with a pre-signing PDF checklist included.",
+    "featured": false
+  },
+  {
+    "name": "StayLocalKit Redact PDF",
+    "url": "https://staylocalkit.com/tools/redact-pdf",
+    "category": "PDF Tools",
+    "pricing": "Free",
+    "description": "Permanently redact sensitive text and regions in PDFs locally in your browser via selective rasterization, with automatic post-export verification and zero uploads.",
+    "featured": false
+  },
+  {
+    "name": "PdfWeave",
+    "url": "https://pdfweave.aicrawl.de",
+    "category": "PDF Tools",
+    "pricing": "Free",
+    "description": "Free browser-local PDF tool to merge files, delete, rotate and reorder pages, print results and export pages as PNG or JPEG images.",
     "featured": false
   },
   {
@@ -2465,6 +2713,78 @@
     "featured": false
   },
   {
+    "name": "Sumbreak Answer",
+    "url": "https://sumbreakanswer.today/",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "description": "Free companion site for the daily Sumbreak number puzzle with spoiler-free hints, step-by-step solving walkthroughs, and clear daily answers.",
+    "featured": false
+  },
+  {
+    "name": "Terraday",
+    "url": "https://terraday.io/",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "description": "Practice geography by identifying countries from their outlines and using distance clues to narrow down guesses.",
+    "featured": false
+  },
+  {
+    "name": "MyKrillion Practice",
+    "url": "https://mykrillion.com/krillion-practice",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "description": "Explore 60 original trivia prompts by category and practice finding less common answers in timed rounds.",
+    "featured": false
+  },
+  {
+    "name": "TafelHeld",
+    "url": "https://tafelheld.moersbergerit.de/",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "description": "Run a privacy-friendly digital classroom board with timer, name picker, groups, seating plans, and QR polls without requiring student accounts.",
+    "featured": false
+  },
+  {
+    "name": "Egmaaly (إجمعلي) Class Schedule Maker",
+    "url": "https://www.egmaaly.com/en/tools/class-schedule",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "description": "Free class schedule maker for tutors: add groups, days and times, then download the weekly timetable as an image or PDF.",
+    "featured": false
+  },
+  {
+    "name": "Egmaaly (إجمعلي) Attendance Sheet Maker",
+    "url": "https://www.egmaaly.com/en/tools/attendance-sheet-maker",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "description": "Free attendance sheet maker for tutors: type your students' names and download a printable attendance sheet as PDF or Excel.",
+    "featured": false
+  },
+  {
+    "name": "SpinWheel World",
+    "url": "https://spinwheelworld.com",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "description": "Free spin-the-wheel random picker for classrooms, giveaways and decisions, with name, number and yes-or-no wheels, no signup required.",
+    "featured": false
+  },
+  {
+    "name": "Numble (Play Dle Games)",
+    "url": "https://playdlegames.com/play/numble",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "description": "Play a daily or unlimited number-code puzzle, guessing four or five digits with color clues in limited tries, no account needed.",
+    "featured": false
+  },
+  {
+    "name": "Smartest Country Games",
+    "url": "https://smartestcountrygames.com/",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "description": "Play free one-versus-one browser trivia duels on flags, capitals, geography, history, science and math, with Elo country leaderboards.",
+    "featured": false
+  },
+  {
     "category": "Productivity Tools",
     "description": "Free browser tools for PDFs, images, text and Asia-focused calculators; no sign-up, files processed locally on your device.",
     "featured": false,
@@ -2855,6 +3175,54 @@
     "category": "Design Tools",
     "pricing": "Free",
     "description": "Copy kaomoji, Unicode symbols and invisible blank characters in one tap, or compose custom faces with a symmetry maker, without signup.",
+    "featured": false
+  },
+  {
+    "name": "GridHub",
+    "url": "https://gridhub.cc/",
+    "category": "Design Tools",
+    "pricing": "Free",
+    "description": "Create drawing grids, check canvas proportions, print reference grids and plan mural dimensions with browser-based tools for artists.",
+    "featured": false
+  },
+  {
+    "name": "ID Card Maker by YadeApps",
+    "url": "https://yadeapps.com/tools/id-card-maker/",
+    "category": "Design Tools",
+    "pricing": "Free",
+    "description": "Paste a team list or CSV, add photos, and print CR80 ID cards with QR codes; everything runs in the browser without an account.",
+    "featured": false
+  },
+  {
+    "name": "Color Matching Game",
+    "url": "https://colormatchinggames.com/",
+    "category": "Design Tools",
+    "pricing": "Free",
+    "description": "Mix paints in the browser to match a target colour, check your score, and challenge friends with the same colour.",
+    "featured": false
+  },
+  {
+    "name": "Photo Pattern Maker",
+    "url": "https://photopatternmaker.com/",
+    "category": "Design Tools",
+    "pricing": "Freemium",
+    "description": "Preview a photo as cross stitch, bead, crochet, knitting or diamond painting patterns free; downloadable printable patterns are paid.",
+    "featured": false
+  },
+  {
+    "name": "LightRef",
+    "url": "https://lightref.online/",
+    "category": "Design Tools",
+    "pricing": "Free",
+    "description": "Move a light around 3D heads and simple shapes, compare value steps, and export lighting references for drawing as PNGs.",
+    "featured": false
+  },
+  {
+    "name": "PrivCAD STL Repair",
+    "url": "https://privcad.com/stl-repair/",
+    "category": "Design Tools",
+    "pricing": "Free",
+    "description": "Repair non-watertight STL meshes locally in your browser: stitch cracked edges, patch holes, fix normals and download slicer-ready Binary STL.",
     "featured": false
   },
   {
@@ -4035,6 +4403,166 @@
     "featured": false
   },
   {
+    "name": "Docformly Tip Calculator",
+    "url": "https://docformly.com/tip-calculator/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free tip calculator: enter bill and tip percentage, split between people, see tip, total and each share, with worked examples.",
+    "featured": false
+  },
+  {
+    "name": "Moersberger Tools",
+    "url": "https://www.moersbergertools.de/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "94 free German online calculators, PDF utilities, QR-bill generators and printable templates for money, law, care and files, without registration.",
+    "featured": false
+  },
+  {
+    "name": "YardFigure",
+    "url": "https://yardfigure.netlify.app/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free construction calculators for cubic yards, fence, tile, paint, concrete, flooring, gravel and decks, with material lists and cost estimates.",
+    "featured": false
+  },
+  {
+    "name": "Egmaaly (إجمعلي) Tutoring Income Calculator",
+    "url": "https://www.egmaaly.com/en/tools/tutoring-income-calculator",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free tutoring income calculator: enter groups, students and prices, the center's share and expenses, and see your monthly take-home pay.",
+    "featured": false
+  },
+  {
+    "name": "Free Online Calculator",
+    "url": "https://huain12.github.io/calculator/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free scientific and all-in-one calculators for math, finance, health and everyday conversions, with no sign-up required to use them.",
+    "featured": false
+  },
+  {
+    "name": "KnitYard Blanket Yarn Calculator",
+    "url": "https://ahmadlashari55.github.io/knityard/blanket-yarn-calculator.html",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free blanket yarn calculator: yards, metres and skeins from blanket size, yarn weight and stitch, with the maths shown step by step.",
+    "featured": false
+  },
+  {
+    "name": "KnitYard Beanie Size Calculator",
+    "url": "https://ahmadlashari55.github.io/knityard/beanie-size-calculator.html",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free beanie size calculator: cast-on stitches, brim rows and crown decreases from head size and your gauge, fitted or slouchy.",
+    "featured": false
+  },
+  {
+    "name": "KnitYard Yarn Weight Converter",
+    "url": "https://ahmadlashari55.github.io/knityard/yarn-weight-converter.html",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free yarn weight converter and chart: Craft Yarn Council weights 0-7 with wraps per inch, gauge, hook and needle sizes.",
+    "featured": false
+  },
+  {
+    "name": "PlanAutonomy",
+    "url": "https://planautonomy.com/en/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Calculate backup battery and power-station size from your appliances, outage hours and watts, plus solar recharge and generator options.",
+    "featured": false
+  },
+  {
+    "name": "EEI & ITN Filing Checker",
+    "url": "https://blinkshift.net/do-i-need-to-file-eei/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Answer questions about destination, shipment value and licenses to check whether EEI filing or an ITN exemption likely applies.",
+    "featured": false
+  },
+  {
+    "name": "Landed Cost & Duty Estimator",
+    "url": "https://blinkshift.net/landed-cost-duty-estimator/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Estimate duty, tax and total landed cost for international shipments using your own item value, shipping and rate inputs.",
+    "featured": false
+  },
+  {
+    "name": "Air Freight Volumetric Weight Calculator",
+    "url": "https://blinkshift.net/air-freight-volumetric-weight-calculator/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Calculate air freight volumetric, actual and chargeable weight from package dimensions, with optional cost estimate using your per-kilogram rate.",
+    "featured": false
+  },
+  {
+    "name": "Jewelry Shipping Declared Value Calculator",
+    "url": "https://blinkshift.net/jewelry-shipping-declared-value-calculator/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Compare FedEx, UPS and USPS declared-value limits for jewelry packages and see how much value remains uncovered by carrier.",
+    "featured": false
+  },
+  {
+    "name": "DIY Project Calc",
+    "url": "https://diyprojectcalc.blogspot.com/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free DIY material calculators for paint, tile, concrete, flooring and more, with imperial and metric units, formulas and worked examples.",
+    "featured": false
+  },
+  {
+    "name": "Cake Pricing Calculator",
+    "url": "https://cakepricingcalculators.com",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Price cakes, cookies and cupcakes from ingredients, labour, packaging and margin, with formulas, worked examples and related baking calculators.",
+    "featured": false
+  },
+  {
+    "name": "Levagi",
+    "url": "https://levagi.com/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Calculate current, weighted and final grades, test scores and required exam scores for students, free in browser without registration.",
+    "featured": false
+  },
+  {
+    "name": "Tarot Birth Card Calculator",
+    "url": "https://z-ax.com/tarotia/tarot-birth-card-calculator/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Enter a birth date to get your tarot birth card and soul card from the Major Arcana, with upright and reversed themes for each.",
+    "featured": false
+  },
+  {
+    "name": "YardMathPro",
+    "url": "https://yardmathpro.com/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free landscaping calculators for mulch, gravel, soil and concrete showing cubic yards, tons, bag counts and formulas, with no sign-up required.",
+    "featured": false
+  },
+  {
+    "name": "Billable Hours Calculator",
+    "url": "https://martechchoice.com/billable-hours-calculator/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Enter task time and hourly rates, apply 6- or 15-minute billing increments, and copy or export invoice lines with no signup.",
+    "featured": false
+  },
+  {
+    "name": "ProjectCalcKit",
+    "url": "https://projectcalckit.com/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free construction calculators for concrete, flooring, fencing, roofing and paint, with formulas and worked examples for home projects.",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
@@ -4408,6 +4936,22 @@
     "featured": false
   },
   {
+    "name": "SavePop",
+    "url": "https://savepop.app",
+    "category": "Social Media Tools",
+    "pricing": "Free",
+    "description": "Free online downloader to save public videos from major social platforms in SD, HD, or MP3 where available, without login.",
+    "featured": false
+  },
+  {
+    "name": "Friendvent",
+    "url": "https://friendvent.com/",
+    "category": "Social Media Tools",
+    "pricing": "Freemium",
+    "description": "Create one free advent calendar link, let friends fill the 24 doors, and open one a day in December.",
+    "featured": false
+  },
+  {
     "number": 240,
     "name": "Internal Link Opportunity Finder",
     "url": "https://trytoolz.com/internal-link-opportunity-finder/",
@@ -4535,6 +5079,14 @@
     "category": "SEO Tools",
     "pricing": "Free",
     "description": "Estimates a local SEO payback month and twelve-month result from your own cost, lead, close rate and customer value figures.",
+    "featured": false
+  },
+  {
+    "name": "Krawlup",
+    "url": "https://krawlup.com/site-report",
+    "category": "SEO Tools",
+    "pricing": "Freemium",
+    "description": "Run a free website report covering page speed, AI crawler access, trust and security checks, with two scans monthly, no signup.",
     "featured": false
   },
   {
@@ -4826,6 +5378,54 @@
     "featured": false
   },
   {
+    "name": "MoersbergerGuide Dupe Finder",
+    "url": "https://www.moersbergerguide.de/duftzwillinge/dupe-finder/",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Free German fragrance alternative finder comparing perfume dupes by price per 100ml, with search, price filter and availability sorting.",
+    "featured": false
+  },
+  {
+    "name": "Bracketmade",
+    "url": "https://bracketmade.com/",
+    "category": "Productivity Tools",
+    "pricing": "Freemium",
+    "description": "Browser-based tournament bracket maker for single elimination, double elimination, round robin and Swiss formats, free without account for up to 16 teams.",
+    "featured": false
+  },
+  {
+    "name": "Tools360Pro",
+    "url": "https://tools360pro.com/",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Browser tools for images, PDFs, calculators, text and developer tasks, usable without sign-up for everyday file and number work.",
+    "featured": false
+  },
+  {
+    "name": "Appliance Repair Log",
+    "url": "https://apps.newideas.cc/appliance-repair/",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Track appliance warranty dates, model and serial numbers and repair visits, then export a printable repair handoff PDF locally.",
+    "featured": false
+  },
+  {
+    "name": "Scope of Work Generator",
+    "url": "https://martechchoice.com/scope-of-work-generator/",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Build client deliverables, exclusions, revision terms and milestone payments, then copy, download Markdown or print a Scope of Work PDF, no signup.",
+    "featured": false
+  },
+  {
+    "name": "BidCheck Free Local Bid Checker",
+    "url": "https://bid.newidea.top/free-check",
+    "category": "Productivity Tools",
+    "pricing": "Freemium",
+    "description": "Verify Chinese tender RMB uppercase-lowercase amounts, line-item math, template placeholders, and hidden Word revisions locally in your browser without uploads or signup. Chinese interface.",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Convert iPhone HEIC photos to JPG free in your browser, no upload, with batch support and original quality options.",
     "featured": false,
@@ -5023,6 +5623,38 @@
     "category": "Image Tools",
     "pricing": "Free",
     "description": "Free online image tools to convert, compress, resize and remove backgrounds from JPG, PNG and WebP images without sign-up.",
+    "featured": false
+  },
+  {
+    "name": "SpriteSheetGen GIF to Sprite Sheet",
+    "url": "https://spritesheetgen.com/gif-to-sprite-sheet/",
+    "category": "Image Tools",
+    "pricing": "Free",
+    "description": "Split animated GIFs into equal frames and repack them as transparent 2D sprite sheets with JSON frame data, entirely in the browser.",
+    "featured": false
+  },
+  {
+    "name": "ToolNest Image Tools",
+    "url": "https://www.toolnestutility.com/p/image-tools-50-free-online-tools.html",
+    "category": "Image Tools",
+    "pricing": "Free",
+    "description": "Free browser-based image tools for converting, resizing, cropping, compressing, rotating and editing images without installing additional software.",
+    "featured": false
+  },
+  {
+    "name": "MetaOut",
+    "url": "https://metaout.com/",
+    "category": "Image Tools",
+    "pricing": "Free",
+    "description": "Inspect and strip EXIF, GPS, C2PA and AI prompt metadata from photos, PDFs, Office files and MP3 audio locally in your browser.",
+    "featured": false
+  },
+  {
+    "name": "PicCalc",
+    "url": "https://piccalc.com/",
+    "category": "Image Tools",
+    "pricing": "Free",
+    "description": "Free image tools that run in your browser to convert formats, resize, compress and create ICO files locally without uploading your photos.",
     "featured": false
   },
   {
