@@ -1171,6 +1171,14 @@
     "featured": false
   },
   {
+    "name": "Ji Builds Tools",
+    "url": "https://jibuilds-tools.netlify.app/",
+    "description": "Free no-signup calculators helping sellers and small operators estimate marketplace fees, profit, pricing, taxes, and hourly earnings before listing or accepting work.",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
