@@ -4563,6 +4563,14 @@
     "featured": false
   },
   {
+    "name": "TRAQX Cake Pricing Calculator",
+    "url": "https://traqxsoftware.com/cake-pricing-calculator",
+    "description": "Work out a cake's price in pounds from ingredients, time, oven costs, packaging, profit and selling fees. Runs in the browser.",
+    "category": "Calculator Tools",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
