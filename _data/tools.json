@@ -5665,4 +5665,13 @@
     "description": "Free no-login browser tools for dog and cat parents, including printable lost-pet posters, feeding calculators, age charts and sourced food-safety guides.",
     "featured": false
   }
+,
+  {
+    "name": "FontDecor",
+    "url": "https://fontdecor.com/",
+    "category": "Social Media Tools",
+    "pricing": "Free",
+    "description": "Free fancy text and font generators with copy-paste styles, symbols and text effects for social media bios, captions and messages.",
+    "featured": false
+  }
 ]
