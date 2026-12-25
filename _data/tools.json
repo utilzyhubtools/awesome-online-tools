@@ -5665,4 +5665,13 @@
     "description": "Free no-login browser tools for dog and cat parents, including printable lost-pet posters, feeding calculators, age charts and sourced food-safety guides.",
     "featured": false
   }
+,
+  {
+    "name": "ConcretePourCalc",
+    "url": "https://concretepourcalc.com/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free concrete calculators for slabs, footings, driveways and patios — cubic yards, 40/60/80 lb bag counts and ready-mix cost, no signup.",
+    "featured": false
+  }
 ]
