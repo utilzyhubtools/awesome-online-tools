@@ -3218,6 +3218,14 @@
     "featured": false
   },
   {
+    "name": "CadToPage DXF and DWG to PDF",
+    "url": "https://cadtopage.com/",
+    "description": "Open supported 2D DXF and DWG drawings in your browser, see which entities could not be drawn, and export a fitted A4 raster PDF.",
+    "category": "Design Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Calculator Tools",
     "description": "63 free online calculators, PDF tools, converters and downloaders for finance, health, construction and everyday tasks, no sign-up required.",
     "featured": false,
