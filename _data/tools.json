@@ -5418,6 +5418,14 @@
     "featured": false
   },
   {
+    "name": "ContractMint",
+    "url": "https://contractmint-8b6.pages.dev",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Draft freelance Statements of Work, Consulting Agreements, Monthly Retainers, and NDAs locally in your browser with instant vector PDF export and zero uploads.",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Convert iPhone HEIC photos to JPG free in your browser, no upload, with batch support and original quality options.",
     "featured": false,
