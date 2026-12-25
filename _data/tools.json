@@ -1163,6 +1163,14 @@
     "featured": false
   },
   {
+    "name": "SellerUnitMath FBA Profit Calculator",
+    "url": "https://sellerunitmath.com/",
+    "description": "Calculate Amazon FBA contribution per unit, margin, ROI and break-even price from the fee figures in your own Seller Central report.",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
