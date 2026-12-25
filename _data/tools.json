@@ -5090,6 +5090,14 @@
     "featured": false
   },
   {
+    "name": "QueryMint",
+    "url": "https://querymint.pages.dev/",
+    "category": "SEO Tools",
+    "pricing": "Freemium",
+    "description": "Analyze Google Search Console CSV exports locally in your browser to detect keyword cannibalization, striking-distance CTR opportunities, and topic clusters without uploading data.",
+    "featured": false
+  },
+  {
     "category": "Audio Tools",
     "description": "Compare 14 keyboard sounds for free in your browser, with separate paid Windows and Mac apps available after a three-day trial.",
     "featured": false,
