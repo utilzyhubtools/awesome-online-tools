@@ -5178,6 +5178,14 @@
     "featured": false
   },
   {
+    "name": "The Audio Stuff Speaker Test",
+    "url": "https://theaudiostuff.com/tools/speaker-test/",
+    "description": "Test left and right channels, phase, bass and treble on speakers or headphones in your browser, free with no account.",
+    "category": "Audio Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Hindi Tools",
     "description": "Free Hinglish tools for India: background remover, photo enhancer, resume builder, GST invoice maker and passport photo maker, without signup or watermark.",
     "featured": false,
