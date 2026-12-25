@@ -72,6 +72,14 @@
     "featured": false
   },
   {
+    "name": "WhoseNo",
+    "url": "https://www.whoseno.com/",
+    "description": "Looks up an unknown phone number and shows spam or scam reports left by other users, covering 27 countries with no signup.",
+    "category": "Network Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "name": "Tesla Wrap Gallery",
     "url": "https://teslawrap.io/design",
     "category": "Image Tools",
