@@ -5418,6 +5418,14 @@
     "featured": false
   },
   {
+    "name": "Simple Counter",
+    "url": "https://www.simplecounter.net/",
+    "description": "Free online counters for clicks, tally marks, reps, people and countdowns, with printable tally sheets and no signup needed.",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Convert iPhone HEIC photos to JPG free in your browser, no upload, with batch support and original quality options.",
     "featured": false,
