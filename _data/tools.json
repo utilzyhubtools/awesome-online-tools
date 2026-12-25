@@ -5672,5 +5672,13 @@
     "pricing": "Free",
     "description": "Free no-login browser tools for dog and cat parents, including printable lost-pet posters, feeding calculators, age charts and sourced food-safety guides.",
     "featured": false
+  },
+  {
+    "name": "Visual Timer",
+    "url": "https://visualtimer.org/",
+    "description": "Browser-based visual countdown timer with a shrinking color dial, Pomodoro presets, silent or chime alerts, and fullscreen mode for classrooms and focus.",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "featured": false
   }
 ]
