@@ -3226,6 +3226,14 @@
     "featured": false
   },
   {
+    "name": "AnimCut",
+    "url": "https://animcut.com/",
+    "category": "Design Tools",
+    "pricing": "Freemium",
+    "description": "Create animated explainer videos, 3D flight maps, bar chart races, and number counters in your browser with free 1080p no-watermark MP4 export.",
+    "featured": false
+  },
+  {
     "category": "Calculator Tools",
     "description": "63 free online calculators, PDF tools, converters and downloaders for finance, health, construction and everyday tasks, no sign-up required.",
     "featured": false,
