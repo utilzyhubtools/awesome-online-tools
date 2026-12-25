@@ -5672,5 +5672,13 @@
     "pricing": "Free",
     "description": "Free no-login browser tools for dog and cat parents, including printable lost-pet posters, feeding calculators, age charts and sourced food-safety guides.",
     "featured": false
+  },
+  {
+    "name": "FruitNBites Tools",
+    "url": "https://tools.fruitnbites.com/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "59 free browser-based calculators and converters, including invoice generator, overtime, Amazon ACOS, Etsy profit and cups to grams. No sign-up, inputs processed locally.",
+    "featured": false
   }
 ]
