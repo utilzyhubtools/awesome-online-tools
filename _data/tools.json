@@ -241,6 +241,13 @@
   },
   {
     "category": "Finance Tools",
+    "description": "Free online calculators for profit margin, compound interest, loans, savings, zakat, currency, discounts and tax, with plain-English guides. No sign-up.",
+    "featured": false,
+    "name": "CalcHub",
+    "pricing": "Free",
+    "url": "https://calchub-kappa-lyart.vercel.app/" },
+  {
+    "category": "Finance Tools",
     "description": "Italian net salary calculator that converts gross annual pay (RAL) to monthly take-home using 2026 IRPEF, INPS and regional tax rules.",
     "featured": false,
     "name": "Calconetto",
