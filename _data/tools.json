@@ -5672,5 +5672,13 @@
     "pricing": "Free",
     "description": "Free no-login browser tools for dog and cat parents, including printable lost-pet posters, feeding calculators, age charts and sourced food-safety guides.",
     "featured": false
+  },
+  {
+    "name": "ScannerTrend Free Trading Tools",
+    "url": "https://www.scannertrend.live/tools",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Free trading calculators for Indian traders: breakeven, lot-size and margin estimates, expiry countdown, candlestick quiz and a WAIT self-test, no sign-up.",
+    "featured": false
   }
 ]
