@@ -5672,5 +5672,13 @@
     "pricing": "Free",
     "description": "Free no-login browser tools for dog and cat parents, including printable lost-pet posters, feeding calculators, age charts and sourced food-safety guides.",
     "featured": false
+  },
+  {
+    "name": "Free Transcript Generator",
+    "url": "https://freetranscriptgenerator.pages.dev/",
+    "category": "AI Tools",
+    "pricing": "Free",
+    "description": "Free browser tools to get YouTube transcripts, convert audio to text, create summaries and download SRT, VTT or TXT captions without signup.",
+    "featured": false
   }
 ]
