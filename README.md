@@ -266,6 +266,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [Site Access Check](https://siteaccesscheck.com/) — Scan a webpage for WCAG 2.2 accessibility violations by severity free; full per-element reports and weekly monitoring are paid. _Freemium_
 - [PwdFortress Password CSV Converter](https://www.pwdfortress.com/en/tools/password-csv-converter) — Convert password-manager CSV exports between common formats in your browser, flagging reused and weak passwords without uploading the file. _Free_
 - [Screen Test by ToolsOfWeb](https://www.toolsofweb.com/tools/dev/screen-test) — Check screen resolution, PPI and measured refresh rate, with dead-pixel, backlight-bleed and banding patterns plus a copyable verdict report, no signup. _Free_
+- [FormatSpot](https://formatspot.com/json-repair) — Repair broken or truncated LLM JSON, convert to CSV, YAML, SQL, TypeScript, Zod or JSON Schema, and call the zero-auth Edge REST API. _Free_
 
 ### Calculator Tools
 
