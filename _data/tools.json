@@ -5090,6 +5090,14 @@
     "featured": false
   },
   {
+    "name": "NitroSERP Technical SEO & AI Visibility Auditor",
+    "url": "https://www.nitroserp.com/tools/technical-seo-audit",
+    "category": "SEO Tools",
+    "pricing": "Free",
+    "description": "Audit any webpage across SERP pixel width, canonical tags, hreflang, JSON-LD schema validation, RFC 9309 robots.txt AI bots, and llms.txt with Markdown export.",
+    "featured": false
+  },
+  {
     "category": "Audio Tools",
     "description": "Compare 14 keyboard sounds for free in your browser, with separate paid Windows and Mac apps available after a three-day trial.",
     "featured": false,
