@@ -5672,5 +5672,14 @@
     "pricing": "Free",
     "description": "Free no-login browser tools for dog and cat parents, including printable lost-pet posters, feeding calculators, age charts and sourced food-safety guides.",
     "featured": false
+  },
+  
+  {
+    "name": "EasyToolsNest Live Flight Tracker",
+    "url": "https://easytoolsnest.com/tools/uae-airport-flight-status",
+    "category": "Travel Tools",
+    "pricing": "Free",
+    "description": "Check live flight status for UAE, Pakistan, India, Bangladesh, Philippines and Sri Lanka airports instantly in your browser, with no signup required.",
+    "featured": false
   }
 ]
