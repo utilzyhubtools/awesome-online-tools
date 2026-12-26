@@ -674,6 +674,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [Appliance Repair Log](https://apps.newideas.cc/appliance-repair/) — Track appliance warranty dates, model and serial numbers and repair visits, then export a printable repair handoff PDF locally. _Free_
 - [Scope of Work Generator](https://martechchoice.com/scope-of-work-generator/) — Build client deliverables, exclusions, revision terms and milestone payments, then copy, download Markdown or print a Scope of Work PDF, no signup. _Free_
 - [BidCheck Free Local Bid Checker](https://bid.newidea.top/free-check) — Verify Chinese tender RMB uppercase-lowercase amounts, line-item math, template placeholders, and hidden Word revisions locally in your browser without uploads or signup. Chinese interface. _Freemium_
+- [Yingju Toolbox](https://tools.wflynn.cn/) — Browser toolbox with 280+ image, PDF, audio, video, text, crypto and developer tools, most processing files locally without login. _Free_
 
 ### Travel Tools
 
