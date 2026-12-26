@@ -2231,6 +2231,14 @@
     "featured": false
   },
   {
+    "name": "PDF Fan OCR",
+    "url": "https://pdf.fan/ocr-pdf/",
+    "description": "PDF Fan adds a searchable text layer to scanned PDFs in the browser and keeps the original page appearance.",
+    "category": "PDF Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Calculator Tools",
     "description": "Free Navy body composition and military fitness calculators with measurement guides and current official standards.",
     "featured": false,
