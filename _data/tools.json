@@ -1932,6 +1932,14 @@
     "featured": false
   },
   {
+    "name": "Prism",
+    "url": "https://thamaraiselvans2005.github.io/prism/",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "description": "Compare two JSON translation files for missing keys and changed placeholders locally in your browser.",
+    "featured": false
+  },
+  {
     "name": "Filenoodle",
     "url": "https://filenoodle.com/",
     "description": "Free browser-based tools to merge, compress, split, convert and sign PDFs, edit images and handle everyday file tasks, with no uploads, account or ads.",
