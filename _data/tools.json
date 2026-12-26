@@ -1315,6 +1315,14 @@
     "featured": false
   },
   {
+    "name": "WhatFishIsThis",
+    "url": "https://whatfishisthis.com/",
+    "category": "AI Tools",
+    "pricing": "Freemium",
+    "description": "Identify a fish from one uploaded photo and compare the likely matches and look-alikes, with up to 10 free scans before any sign-up.",
+    "featured": false
+  },
+  {
     "category": "Writing Tools",
     "description": "Count words, compare text revisions, clean pasted text, and convert Unicode, Morse and binary in the browser without an account.",
     "featured": false,
