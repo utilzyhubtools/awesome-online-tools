@@ -3226,6 +3226,14 @@
     "featured": false
   },
   {
+    "name": "FontTry",
+    "url": "https://fonttry.com/",
+    "description": "Preview free commercial fonts online with your own text, check missing glyphs, and export styled titles as transparent PNG files.",
+    "category": "Design Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Calculator Tools",
     "description": "63 free online calculators, PDF tools, converters and downloaders for finance, health, construction and everyday tasks, no sign-up required.",
     "featured": false,
