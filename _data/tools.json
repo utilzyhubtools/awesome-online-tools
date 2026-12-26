@@ -5178,6 +5178,14 @@
     "featured": false
   },
   {
+    "name": "Chroma Pocket",
+    "url": "https://haidood.github.io/chroma-release/pocket/",
+    "description": "Free zero-login browser 8-track beatmaker, synthesizer, and drum machine with 100 playable sounds, 96 grooves, and local WAV or MIDI export.",
+    "category": "Audio Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Hindi Tools",
     "description": "Free Hinglish tools for India: background remover, photo enhancer, resume builder, GST invoice maker and passport photo maker, without signup or watermark.",
     "featured": false,
