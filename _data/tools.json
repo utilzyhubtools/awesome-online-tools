@@ -5673,4 +5673,13 @@
     "description": "Free no-login browser tools for dog and cat parents, including printable lost-pet posters, feeding calculators, age charts and sourced food-safety guides.",
     "featured": false
   }
+,
+  {
+    "name": "ControllerTest",
+    "url": "https://controllertest.com/tools/",
+    "description": "Free controller diagnostics for buttons, sticks, triggers, vibration, 10-second stick drift, circularity, deadzone, mapping and HID viewing. No download or sign-up; readings stay on device.",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "featured": false
+  }
 ]
