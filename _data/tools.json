@@ -5672,5 +5672,13 @@
     "pricing": "Free",
     "description": "Free no-login browser tools for dog and cat parents, including printable lost-pet posters, feeding calculators, age charts and sourced food-safety guides.",
     "featured": false
+  },
+  {
+    "name": "RedactFrame",
+    "url": "https://redactframe.com/",
+    "description": "Blur faces, sensitive screen info, chats, and hidden GPS in MP4/MOV videos locally in your browser with zero uploads.",
+    "category": "Productivity Tools",
+    "pricing": "Freemium",
+    "featured": false
   }
 ]
