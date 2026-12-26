@@ -4563,6 +4563,14 @@
     "featured": false
   },
   {
+    "name": "TractTape",
+    "url": "https://tracttape.turleydesigns.com/",
+    "description": "Draw a lot, field or parcel on a satellite map to get acres, square feet, hectares and perimeter, and open KML or KMZ files.",
+    "category": "Calculator Tools",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
