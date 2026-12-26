@@ -1171,7 +1171,7 @@
     "featured": false
   },
   {
-    "category": "Developer Tools",
+    "name": "TallyMyTax", "url": "https://tallymytax.com/", "description": "Free, no-signup 2026 US federal tax calculators for tips, overtime, senior, auto-loan, SALT and Schedule 1-A deductions, with plain-English guides.", "category": "Finance Tools", "pricing": "Free", "featured": false }, { "category": "Developer Tools",,
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
     "name": "BestJSON",
