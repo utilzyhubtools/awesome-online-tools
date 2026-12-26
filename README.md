@@ -699,6 +699,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [Photo Pattern Maker](https://photopatternmaker.com/) — Preview a photo as cross stitch, bead, crochet, knitting or diamond painting patterns free; downloadable printable patterns are paid. _Freemium_
 - [LightRef](https://lightref.online/) — Move a light around 3D heads and simple shapes, compare value steps, and export lighting references for drawing as PNGs. _Free_
 - [PrivCAD STL Repair](https://privcad.com/stl-repair/) — Repair non-watertight STL meshes locally in your browser: stitch cracked edges, patch holes, fix normals and download slicer-ready Binary STL. _Free_
+- [Seeli Free PSD Viewer](https://seeli.ai/tools/psd-viewer) - 100% browser-local PSD layer viewer and transparent PNG white-halo checker (no login, zero upload).
 
 ### SEO Tools
 
