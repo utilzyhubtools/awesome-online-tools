@@ -2231,6 +2231,14 @@
     "featured": false
   },
   {
+    "name": "Scanned PDF Checker",
+    "url": "https://ksj.lv/en/sharepoint-tools/scanned-pdf-checker/",
+    "description": "Check PDF files in your browser for pages without a text layer and for mixed text and scans; files are not uploaded.",
+    "category": "PDF Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Calculator Tools",
     "description": "Free Navy body composition and military fitness calculators with measurement guides and current official standards.",
     "featured": false,
