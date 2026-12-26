@@ -2785,6 +2785,14 @@
     "featured": false
   },
   {
+    "name": "English Pronunciation Checker by English Flow",
+    "url": "https://englishflowofficial.github.io/tools/english-pronunciation-checker.html",
+    "description": "Paste any English sentence, hear it spoken, record yourself, and get word-by-word pronunciation feedback in your browser, free with no sign-up.",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Productivity Tools",
     "description": "Free browser tools for PDFs, images, text and Asia-focused calculators; no sign-up, files processed locally on your device.",
     "featured": false,
