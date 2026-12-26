@@ -5672,5 +5672,13 @@
     "pricing": "Free",
     "description": "Free no-login browser tools for dog and cat parents, including printable lost-pet posters, feeding calculators, age charts and sourced food-safety guides.",
     "featured": false
+  },
+  {
+    "name": "KI-Lebenslauf ATS-Check",
+    "url": "https://ki-lebenslauf.de/ats-check/",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Free German-language resume checker that shows the text and reading order an applicant tracking system extracts from your PDF, without account or subscription.",
+    "featured": false
   }
 ]
