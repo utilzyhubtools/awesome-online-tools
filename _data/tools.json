@@ -5672,5 +5672,15 @@
     "pricing": "Free",
     "description": "Free no-login browser tools for dog and cat parents, including printable lost-pet posters, feeding calculators, age charts and sourced food-safety guides.",
     "featured": false
+  },
+  {
+    "name": "PC Bottleneck Calculator",
+    "url": "https://pc-bottleneckcalculator.net/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free tool to check if your CPU will bottleneck your GPU, or vice versa, at 1080p, 1440p and 4K before upgrading.",
+    "featured": false
   }
 ]
+
+
