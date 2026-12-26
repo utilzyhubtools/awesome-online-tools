@@ -5672,5 +5672,13 @@
     "pricing": "Free",
     "description": "Free no-login browser tools for dog and cat parents, including printable lost-pet posters, feeding calculators, age charts and sourced food-safety guides.",
     "featured": false
+  },
+  {
+    "name": "Listing Photo Set Check",
+    "url": "https://aicarvideo.com/tools/listing-photo-set-check/",
+    "category": "Image Tools",
+    "pricing": "Free",
+    "description": "Free in-browser check of 8 to 40 photos of one car for soft, dark, off-color or duplicate shots. Nothing is uploaded, no account needed.",
+    "featured": false
   }
 ]
