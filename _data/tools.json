@@ -4563,6 +4563,14 @@
     "featured": false
   },
   {
+    "name": "True Cost Calculator (Is It Worth Buying)",
+    "url": "https://isitworthbuying.org/tools/true-cost-calculator/",
+    "description": "Free browser-local ownership calculator comparing sticker price, checkout upsells, subscriptions, return-shipping risk, and 3-year costs against retail benchmarks.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
