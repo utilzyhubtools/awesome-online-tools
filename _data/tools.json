@@ -5672,5 +5672,13 @@
     "pricing": "Free",
     "description": "Free no-login browser tools for dog and cat parents, including printable lost-pet posters, feeding calculators, age charts and sourced food-safety guides.",
     "featured": false
+  },
+  {
+    "name": "Gumivoo (DleCentral)",
+    "url": "https://dlecentral.com/play/gumivoo",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "description": "Play a free daily or practice browser word and logic puzzle resetting at 00:00 UTC with local streak tracking and no account.",
+    "featured": false
   }
 ]
