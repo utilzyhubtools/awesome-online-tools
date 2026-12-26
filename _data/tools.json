@@ -1171,6 +1171,14 @@
     "featured": false
   },
   {
+    "name": "RichSignal Futures Calculator",
+    "url": "https://richsignal-kr.github.io/futures-calc/en/",
+    "description": "Free browser futures calculator for position sizing, estimated liquidation price, average entry and expectancy, with no signup or install.",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
