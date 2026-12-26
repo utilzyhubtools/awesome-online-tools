@@ -5672,5 +5672,13 @@
     "pricing": "Free",
     "description": "Free no-login browser tools for dog and cat parents, including printable lost-pet posters, feeding calculators, age charts and sourced food-safety guides.",
     "featured": false
+  },
+  {
+    "name": "PetCalcly",
+    "url": "https://petcalcly.com/",
+    "category": "Pets / Animal Care",
+    "pricing": "Free",
+    "description": "Free calculators for dogs, cats, and fish covering age, feeding, calories, pregnancy, weight, and care costs, with formulas and worked examples shown.",
+    "featured": false
   }
 ]
