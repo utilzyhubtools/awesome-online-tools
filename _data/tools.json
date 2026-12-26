@@ -5090,6 +5090,14 @@
     "featured": false
   },
   {
+    "name": "Hookscore",
+    "url": "https://hookscore.io/",
+    "description": "Audits a landing page, a website's passive security setup or an uploaded short video; the score and first fix are free, full report paid.",
+    "category": "SEO Tools",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
     "category": "Audio Tools",
     "description": "Compare 14 keyboard sounds for free in your browser, with separate paid Windows and Mac apps available after a three-day trial.",
     "featured": false,
