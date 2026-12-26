@@ -4563,6 +4563,14 @@
     "featured": false
   },
   {
+    "name": "Electric Trike Range Calculator",
+    "url": "https://etrikeparts.com/electric-trike-range-calculator",
+    "description": "Estimate electric trike range from battery voltage, capacity, load, speed, terrain, temperature and pedaling, then compare the same trip at other speeds.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
