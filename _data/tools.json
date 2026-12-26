@@ -2785,6 +2785,14 @@
     "featured": false
   },
   {
+    "name": "Stampdle",
+    "url": "https://stampdle.com/",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "description": "Guess a fictional traveller's country from written clues about everyday life, with distance and direction hints, in unlimited rounds or one shared daily puzzle.",
+    "featured": false
+  },
+  {
     "category": "Productivity Tools",
     "description": "Free browser tools for PDFs, images, text and Asia-focused calculators; no sign-up, files processed locally on your device.",
     "featured": false,
