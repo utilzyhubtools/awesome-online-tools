@@ -5426,6 +5426,14 @@
     "featured": false
   },
   {
+    "name": "CSV to ICS Converter",
+    "url": "https://ami3466.github.io/browser-extensions/tools/csv-to-ics.html",
+    "description": "Converts a spreadsheet of dates into an ICS calendar file in the browser, with US or day-first dates and a preview before download.",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Convert iPhone HEIC photos to JPG free in your browser, no upload, with batch support and original quality options.",
     "featured": false,
