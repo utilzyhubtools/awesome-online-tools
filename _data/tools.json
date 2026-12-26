@@ -2231,6 +2231,14 @@
     "featured": false
   },
   {
+    "name": "YearSheet 2027",
+    "url": "https://suyuelab.com/yearsheet/",
+    "category": "PDF Tools",
+    "pricing": "Free",
+    "description": "Browser-based 2027 wall calendar PDF generator with local .ics import, 22-country holidays, and print-ready A4, Letter, Arch D 24x36, A0, and A1 vector exports.",
+    "featured": false
+  },
+  {
     "category": "Calculator Tools",
     "description": "Free Navy body composition and military fitness calculators with measurement guides and current official standards.",
     "featured": false,
