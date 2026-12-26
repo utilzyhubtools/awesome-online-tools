@@ -1932,6 +1932,14 @@
     "featured": false
   },
   {
+    "name": "DeskCheatSheet",
+    "url": "https://deskcheatsheet.pages.dev/",
+    "description": "Free client-side browser tools for developers and analysts, including a Google Sheets QUERY builder, VLOOKUP-to-XLOOKUP converter, PowerShell script generator, and cheat sheets.",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "name": "Filenoodle",
     "url": "https://filenoodle.com/",
     "description": "Free browser-based tools to merge, compress, split, convert and sign PDFs, edit images and handle everyday file tasks, with no uploads, account or ads.",
