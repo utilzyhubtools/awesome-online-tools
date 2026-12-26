@@ -5672,5 +5672,13 @@
     "pricing": "Free",
     "description": "Free no-login browser tools for dog and cat parents, including printable lost-pet posters, feeding calculators, age charts and sourced food-safety guides.",
     "featured": false
+  },
+  {
+    "name": "VixWall LED Wall Calculator",
+    "url": "https://vixwall.com/calculator",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free browser-based LED video wall calculator for sizing cabinet matrices, native resolution, NovaStar ports, peak circuit amps, 5-year power TCO, and client-side BOM PDF.",
+    "featured": false
   }
 ]
