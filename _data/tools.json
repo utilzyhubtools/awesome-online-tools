@@ -2785,6 +2785,14 @@
     "featured": false
   },
   {
+    "name": "Bell Dates",
+    "url": "https://belldates.turleydesigns.com/",
+    "description": "Official school calendar dates for the 25 largest US school districts, each linked to the district's own file, with phone calendar feeds.",
+    "category": "Education Tools",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
     "category": "Productivity Tools",
     "description": "Free browser tools for PDFs, images, text and Asia-focused calculators; no sign-up, files processed locally on your device.",
     "featured": false,
