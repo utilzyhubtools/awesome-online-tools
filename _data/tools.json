@@ -5672,5 +5672,13 @@
     "pricing": "Free",
     "description": "Free no-login browser tools for dog and cat parents, including printable lost-pet posters, feeding calculators, age charts and sourced food-safety guides.",
     "featured": false
+  },
+  {
+    "name": "True Cost Calculator (Is It Worth Buying)",
+    "url": "https://isitworthbuying.org/tools/true-cost-calculator/",
+    "description": "Free browser calculator that computes real Year-1 landed cost, 3-year ownership projection, consumable replacements, and cost-per-use for home, sleep, and travel purchases with no sign-up.",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "featured": false
   }
 ]
