@@ -3226,6 +3226,14 @@
     "featured": false
   },
   {
+    "name": "ShadowLampMaker",
+    "url": "https://shadowlampmaker.com/",
+    "category": "Design Tools",
+    "pricing": "Freemium",
+    "description": "Browser CAD tool converting silhouettes into support-free 3MF and STL wall shadow lamp kits, with free tolerance coupons and optics calculator.",
+    "featured": false
+  },
+  {
     "category": "Calculator Tools",
     "description": "63 free online calculators, PDF tools, converters and downloaders for finance, health, construction and everyday tasks, no sign-up required.",
     "featured": false,
