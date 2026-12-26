@@ -1,4 +1,5 @@
 [
+  {"name": "ShortcutGrid", "url": "https://shortcutgrid.com", "description": "Free keyboard shortcut and symbol reference for looking up shortcuts and special characters online.", "category": "Productivity", "pricing": "Free", "featured": false},
   {
     "category": "Network Tools",
     "description": "Preview your webcam in your browser and verify that the camera works before joining a video call.",
