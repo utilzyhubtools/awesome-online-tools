@@ -5658,6 +5658,14 @@
     "featured": false
   },
   {
+    "name": "ROC Toolz Image Compressor",
+    "url": "https://roctoolz.com/image-compressor",
+    "category": "Image Tools",
+    "pricing": "Free",
+    "description": "Compress JPG, PNG and WebP images in your browser to a target size in KB, with no sign-up and no upload.",
+    "featured": false
+  },
+  {
     "category": "Pets / Animal Care",
     "description": "Check whether foods, houseplants, essential oils and household products are safe or toxic for cats.",
     "featured": false,
