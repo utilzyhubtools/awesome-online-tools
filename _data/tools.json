@@ -5672,5 +5672,13 @@
     "pricing": "Free",
     "description": "Free no-login browser tools for dog and cat parents, including printable lost-pet posters, feeding calculators, age charts and sourced food-safety guides.",
     "featured": false
+  },
+  {
+    "category": "Developer Tools",
+    "description": "A suite of free browser utilities for developers and designers: converters, formatters, generators and color tools. No signup; everything runs locally in your browser.",
+    "featured": false,
+    "name": "Poket Dev Free Tools",
+    "pricing": "Free",
+    "url": "https://poketdev.com/"
   }
 ]
