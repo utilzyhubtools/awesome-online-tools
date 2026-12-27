@@ -5090,6 +5090,14 @@
     "featured": false
   },
   {
+    "name": "Cortex Studio GEO Audit",
+    "url": "https://cortexstudio.ca/en/tools/geo-audit",
+    "description": "Check brand mentions and website citations in English or French ChatGPT answers and export the results to CSV.",
+    "category": "SEO Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Audio Tools",
     "description": "Compare 14 keyboard sounds for free in your browser, with separate paid Windows and Mac apps available after a three-day trial.",
     "featured": false,
