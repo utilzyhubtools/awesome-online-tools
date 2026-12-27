@@ -2239,6 +2239,14 @@
     "featured": false
   },
   {
+    "name": "4Dev PDF to Word Converter",
+    "url": "https://4dev.net/pdf-to-word",
+    "category": "PDF Tools",
+    "pricing": "Freemium",
+    "description": "Convert text-based PDFs up to 50 MB to editable Word files in your browser, keeping tables and right-to-left text, without uploading.",
+    "featured": false
+  },
+  {
     "category": "Calculator Tools",
     "description": "Free Navy body composition and military fitness calculators with measurement guides and current official standards.",
     "featured": false,
