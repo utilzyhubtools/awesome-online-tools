@@ -1171,6 +1171,14 @@
     "featured": false
   },
   {
+    "name": "NettClarity",
+    "url": "https://nettclarity.co.uk/",
+    "description": "Free UK take-home pay calculators for 2026/27, including pro rata salary, salary sacrifice and bonus tax, with worked examples and GOV.UK sources. No sign-up.",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
