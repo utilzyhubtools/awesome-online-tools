@@ -5672,5 +5672,14 @@
     "pricing": "Free",
     "description": "Free no-login browser tools for dog and cat parents, including printable lost-pet posters, feeding calculators, age charts and sourced food-safety guides.",
     "featured": false
+  },
+  {
+    "name": "ToolzyVers",
+    "url": "https://toolzyvers.blogspot.com/",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "16 free browser tools for PDFs, QR codes, calculators, image utilities, text tools and password generation, with no sign-up.",
+    "featured": false
   }
+
 ]
