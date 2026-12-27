@@ -1315,6 +1315,14 @@
     "featured": false
   },
   {
+    "name": "AnyMotion",
+    "url": "https://anymotion.im/",
+    "category": "AI Tools",
+    "pricing": "Freemium",
+    "description": "Browser-based AI video editor that removes pauses, filler words, and retakes automatically, generates word-synced captions in 30+ languages, and exports HD MP4 without watermarks.",
+    "featured": false
+  },
+  {
     "category": "Writing Tools",
     "description": "Count words, compare text revisions, clean pasted text, and convert Unicode, Morse and binary in the browser without an account.",
     "featured": false,
