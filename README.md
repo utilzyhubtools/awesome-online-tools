@@ -523,6 +523,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [Schriftensgenerator](https://schriftensgenerator.de/) — Free German Unicode font generator: type text, pick a style, and copy cool fonts for Instagram, TikTok, WhatsApp and Discord. _Free_
 - [OpenMeWhen](https://openmewhen.app/) — Write up to six Open When letters for free and share them in one link without creating an account. _Freemium_
 - [NameForge](https://names.aicrawl.de) — Free full-name generator from real SSA 1880-2025 baby-name data and Census 2020 surnames, by era, style, meaning, origin and letter. _Free_
+- [Free Online Teleprompter](https://greenscreenapp.us/tools/online-teleprompter/) — Paste a script and read it on a free online teleprompter with adjustable speed, font size, mirror mode and fullscreen, with no sign-up. _Free_
 
 ### Education Tools
 
