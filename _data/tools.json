@@ -3322,7 +3322,9 @@
     "description": "Work out how many 4x8, 4x10 or 4x12 drywall sheets a room needs, including waste allowance. Free, no sign-up, runs in your browser.",
     "pricing": "Free",
     "featured": false
+  
   },
+  
   {
     "number": 194,
     "name": "Concrete Slab Calculator Online",
@@ -5671,6 +5673,14 @@
     "category": "Pets / Animal Care",
     "pricing": "Free",
     "description": "Free no-login browser tools for dog and cat parents, including printable lost-pet posters, feeding calculators, age charts and sourced food-safety guides.",
+    "featured": false
+  },
+ {
+    "name": "Intelligent Calculator",
+    "url": "https://intelcalculator.com",
+    "description": "Free online calculators for finance, math, GPA, health, conversions, and everyday calculations with clear inputs and fast, accurate results.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
     "featured": false
   }
 ]
