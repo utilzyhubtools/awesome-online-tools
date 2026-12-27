@@ -2239,6 +2239,14 @@
     "featured": false
   },
   {
+    "name": "4Dev JPG to PDF Converter",
+    "url": "https://4dev.net/jpg-to-pdf",
+    "category": "PDF Tools",
+    "pricing": "Freemium",
+    "description": "Turn JPG photos into PDF files in your browser, up to 10 at a time, with cropping, no watermark and no upload.",
+    "featured": false
+  },
+  {
     "category": "Calculator Tools",
     "description": "Free Navy body composition and military fitness calculators with measurement guides and current official standards.",
     "featured": false,
