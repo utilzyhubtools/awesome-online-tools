@@ -2231,6 +2231,14 @@
     "featured": false
   },
   {
+    "name": "QuietDesk",
+    "url": "https://fogstudiokr-lgtm.github.io/",
+    "category": "PDF Tools",
+    "pricing": "Free",
+    "description": "Free browser-only tools for PDF signing, redaction, merging and conversion, invoices, time cards and photo metadata removal. Nothing is uploaded.",
+    "featured": false
+  },
+  {
     "category": "Calculator Tools",
     "description": "Free Navy body composition and military fitness calculators with measurement guides and current official standards.",
     "featured": false,
