@@ -5105,6 +5105,14 @@
     "pricing": "Free",
     "featured": false
   },
+      {
+              "name": "Domain Audit Free AI Crawler Access Checker",
+              "url": "https://domain-audit-free.timotheebusch.workers.dev/ai-crawler-access",
+              "description": "Checks whether GPTBot, ClaudeBot, PerplexityBot and other AI crawlers can reach a site, comparing robots.txt rules with live responses and llms.txt.",
+              "category": "SEO Tools",
+              "pricing": "Free",
+              "featured": false
+      },
   {
     "category": "Audio Tools",
     "description": "Compare 14 keyboard sounds for free in your browser, with separate paid Windows and Mac apps available after a three-day trial.",
