@@ -4843,6 +4843,14 @@
     "featured": false
   },
   {
+    "name": "FramingBlueprint",
+    "url": "https://framingblueprint.com/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free browser-based carpentry and deck framing calculators for stair stringers, rafters, joists, beams, and board feet using IRC and DCA-6.",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
