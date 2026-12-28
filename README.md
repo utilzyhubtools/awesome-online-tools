@@ -233,6 +233,7 @@ A community directory of free online tools submitted by their makers — calcula
 
 ### Developer Tools
 
+- [Alook OpenCode Config Generator](https://alook.ai/tools/opencode-config-generator) — Build and validate `opencode.json` provider, model, MCP, and permission configs locally in your browser without an account or uploading your input. _Free_
 - [BestJSON](https://bestjson.com/) — Format, validate, repair and compare JSON locally in your browser without an account or uploading your input. _Free_
 - [Online Ctrl+H](https://ctrlh.pages.dev/) — Find and replace text in bulk with plain text or regex, match case, whole word and per-line mode, privately in your browser. _Free_
 - [Buidl Now!](https://buidl.pzza.works/) — Collection of free browser developer tools for formatting JSON, YAML, SQL and XML, decoding JWTs, hashing, cron parsing and UUID generation. _Free_
