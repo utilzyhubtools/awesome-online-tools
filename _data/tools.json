@@ -4675,6 +4675,14 @@
     "featured": false
   },
   {
+    "category": "Calculator Tools",
+    "description": "Compare monthly API costs across language models using input and output tokens per request, daily request volume, and the cached input percentage.",
+    "featured": false,
+    "name": "MeetNewAI LLM API Cost Calculator",
+    "pricing": "Free",
+    "url": "https://meetnewai.com/models/api-cost-calculator"
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
