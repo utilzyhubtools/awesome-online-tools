@@ -6088,5 +6088,13 @@
     "pricing": "Free",
     "description": "Free no-login browser tools for dog and cat parents, including printable lost-pet posters, feeding calculators, age charts and sourced food-safety guides.",
     "featured": false
+  },
+    {
+    "name": "Website Themes Hub",
+    "url": "https://huain12.github.io/website-themes-hub/",
+    "category": "Design Tools",
+    "pricing": "Free",
+    "description": "Free responsive website themes and HTML templates for portfolios, business, blogs, and e-commerce, with live previews and instant downloads.",
+    "featured": false
   }
 ]
