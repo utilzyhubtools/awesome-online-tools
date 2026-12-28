@@ -4843,6 +4843,14 @@
     "featured": false
   },
   {
+    "name": "Observatório de Taxas - Monetary Correction Calculator",
+    "url": "https://observatoriodetaxas.tec.br/correcao/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Updates a monetary value between two dates using official Brazilian inflation indexes (IPCA, IGP-M, INPC, IGP-DI) published by the Central Bank.",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
