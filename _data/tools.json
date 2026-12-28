@@ -72,6 +72,14 @@
     "featured": false
   },
   {
+    "name": "LAN Speed Test by file.tc",
+    "url": "https://www.file.tc/lan-speed-test.html",
+    "category": "Network Tools",
+    "pricing": "Free",
+    "description": "Measure the transfer speed between two devices on the same Wi-Fi or cable network by opening one page on both, with ping and jitter.",
+    "featured": false
+  },
+  {
     "name": "Tesla Wrap Gallery",
     "url": "https://teslawrap.io/design",
     "category": "Image Tools",
