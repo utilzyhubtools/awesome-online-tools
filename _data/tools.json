@@ -4842,7 +4842,15 @@
     "description": "Free home improvement calculators for roofing, flooring, concrete, paint, landscaping and renovation projects, usable in the browser without signing up.",
     "featured": false
   },
-  {
+{
+  "name": "Pythagoras Equation Solver",
+  "url": "https://pythagorasequationsolver.com/",
+  "description": "Free right-triangle solver that finds missing sides and angles, showing exact radicals, decimals, a proportional diagram, and step-by-step working.",
+  "category": "Calculator Tools",
+  "pricing": "Free",
+  "featured": false
+},
+{
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
