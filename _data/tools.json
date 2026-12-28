@@ -1195,6 +1195,14 @@
     "featured": false
   },
   {
+    "name": "Tiny Duck Tools",
+    "url": "https://tinyducktools.com/",
+    "description": "Free browser calculators for mortgages, compound interest and Taiwan annual leave, overtime, salary and severance, plus PDF merge and image compression.",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
