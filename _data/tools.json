@@ -6088,5 +6088,13 @@
     "pricing": "Free",
     "description": "Free no-login browser tools for dog and cat parents, including printable lost-pet posters, feeding calculators, age charts and sourced food-safety guides.",
     "featured": false
+  },
+  {
+    "name": "SlidesExtract",
+    "url": "https://slidesextract.com/",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "description": "Free online tool to download publicly available SlideShare presentations as PDF, PPT or PPTX — paste the link, preview slides, download. No login, no installation. PPTX slides are image-based; only public decks can be downloaded.",
+    "featured": false
   }
 ]
