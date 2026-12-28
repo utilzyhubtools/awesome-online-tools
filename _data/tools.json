@@ -6088,5 +6088,14 @@
     "pricing": "Free",
     "description": "Free no-login browser tools for dog and cat parents, including printable lost-pet posters, feeding calculators, age charts and sourced food-safety guides.",
     "featured": false
+  },
+  
+  {
+    "name": "NoUploadKit",
+    "url": "https://nouploadkit.online/",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "91 free browser tools for PDF, images, text and data that run locally on your device, so files are never uploaded.",
+    "featured": false
   }
 ]
