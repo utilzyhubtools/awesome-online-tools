@@ -6088,5 +6088,13 @@
     "pricing": "Free",
     "description": "Free no-login browser tools for dog and cat parents, including printable lost-pet posters, feeding calculators, age charts and sourced food-safety guides.",
     "featured": false
+  },
+  {
+    "name": "VisoPDF",
+    "url": "https://visopdf.com",
+    "description": "26 free PDF tools — merge, split, sign, redact, protect, extract links, flatten forms — running entirely in your browser, no uploads or account.",
+    "category": "PDF Tools",
+    "pricing": "Free",
+    "featured": false
   }
 ]
