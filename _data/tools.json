@@ -5856,5 +5856,13 @@
     "pricing": "Free",
     "description": "Free no-login browser tools for dog and cat parents, including printable lost-pet posters, feeding calculators, age charts and sourced food-safety guides.",
     "featured": false
-  }
+  },
+  {
+  "name": "Grade Percentage Calculator",
+  "url": "https://inlighttools.com/grade-percentage-calculator/",
+  "description": "Calculate your test grade percentage, letter grade, points missed and the score needed to reach a target percentage, free in your browser.",
+  "category": "Calculator Tools",
+  "pricing": "Free",
+  "featured": false
+}
 ]
