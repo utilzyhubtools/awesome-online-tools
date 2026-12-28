@@ -4843,6 +4843,14 @@
     "featured": false
   },
   {
+    "name": "WorthDex Sell-Channel Payout Calculator",
+    "url": "https://worthdex.com/tools/sell-payout-calculator/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Compares estimated net payout for trading cards across common selling channels like eBay, TCGplayer, and local shops.",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
