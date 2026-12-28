@@ -1243,6 +1243,14 @@
     "featured": false
   },
   {
+    "name": "NPS Calculator",
+    "url": "https://retentionpartners.nl/tools/nps-calculator",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free Net Promoter Score calculator: enter promoters, passives and detractors to get your NPS instantly, with the result explained. No sign-up.",
+    "featured": false
+  },
+  {
     "name": "ToolsByMeh",
     "url": "https://toolsbymeh.com/",
     "category": "Calculator Tools",
