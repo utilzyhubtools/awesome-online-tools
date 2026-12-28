@@ -2020,6 +2020,14 @@
     "featured": false
   },
   {
+    "name": "Data Reconciliation Checker",
+    "url": "https://metricoak.com/tools/data-reconciliation-checker",
+    "description": "Compares two CSV or JSON exports in your browser and lists missing rows, changed values and formatting-only differences, with no upload or account.",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "name": "Filenoodle",
     "url": "https://filenoodle.com/",
     "description": "Free browser-based tools to merge, compress, split, convert and sign PDFs, edit images and handle everyday file tasks, with no uploads, account or ads.",
