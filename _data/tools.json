@@ -1,5 +1,13 @@
 [
   {
+    "name": "StructKit",
+    "url": "https://tools.structlab.cn/",
+    "description": "Free suite of 13 browser tools for PDF, images, Excel and 3D models, processing files locally with zero uploads.",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Network Tools",
     "description": "Preview your webcam in your browser and verify that the camera works before joining a video call.",
     "featured": false,
