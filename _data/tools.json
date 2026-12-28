@@ -1195,6 +1195,14 @@
     "featured": false
   },
   {
+    "name": "Free Reseller Profit Calculator",
+    "url": "https://fwq19851986.github.io/reseller-profit-tracker/",
+    "description": "Free profit calculator for eBay, Etsy, Poshmark and Mercari resellers showing profit, margin, ROI and break-even price per order.",
+    "category": "Finance Tools",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
