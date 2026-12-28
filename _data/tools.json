@@ -4843,6 +4843,14 @@
     "featured": false
   },
   {
+    "name": "Dew Point Calculator",
+    "url": "https://traqxsoftware.com/dew-point-calculator",
+    "description": "Works out the dew point from air temperature and humidity, and shows whether a surface is cold enough for water to form on it.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
