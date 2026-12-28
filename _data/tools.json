@@ -5856,5 +5856,13 @@
     "pricing": "Free",
     "description": "Free no-login browser tools for dog and cat parents, including printable lost-pet posters, feeding calculators, age charts and sourced food-safety guides.",
     "featured": false
+  },
+  {
+    "name": "Alem Tools Kit",
+    "url": "https://alemtoolskit.com",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "94 free browser tools in English and Amharic: Ethiopian calendar and time converters, Amharic text tools, PDF, image and calculator utilities. No sign-up.",
+    "featured": false
   }
 ]
