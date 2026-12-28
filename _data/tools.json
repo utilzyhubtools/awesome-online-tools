@@ -6088,5 +6088,13 @@
     "pricing": "Free",
     "description": "Free no-login browser tools for dog and cat parents, including printable lost-pet posters, feeding calculators, age charts and sourced food-safety guides.",
     "featured": false
+  },
+  {
+    "name": "Devopics CSV to Excel",
+    "url": "https://devopics.com/tools/csv-to-excel/",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "description": "Converts CSV files to XLSX locally in your browser while keeping leading zeros and 16-digit IDs as text and neutralizing formulas.",
+    "featured": false
   }
 ]
