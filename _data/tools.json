@@ -1195,6 +1195,14 @@
     "featured": false
   },
   {
+    "name": "Appbooks",
+    "url": "https://oktaspot.com/appbooks/",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Turns App Store Connect and Google Play financial reports into a double-entry book, with CSV, Xero and QuickBooks exports.",
+    "featured": false
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
