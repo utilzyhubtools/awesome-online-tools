@@ -1355,6 +1355,14 @@
     "featured": false
   },
   {
+    "name": "VideoTranslator AI SRT Translator",
+    "url": "https://videotranslator.org/tools/srt-translator",
+    "category": "AI Tools",
+    "pricing": "Free",
+    "description": "Translate SRT, VTT, and ASS subtitle files across 31 languages with exact timestamps; free for 50 cues without signup or 500 signed in.",
+    "featured": false
+  },
+  {
     "category": "Writing Tools",
     "description": "Count words, compare text revisions, clean pasted text, and convert Unicode, Morse and binary in the browser without an account.",
     "featured": false,
