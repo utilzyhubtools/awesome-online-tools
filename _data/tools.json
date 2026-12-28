@@ -6088,5 +6088,13 @@
     "pricing": "Free",
     "description": "Free no-login browser tools for dog and cat parents, including printable lost-pet posters, feeding calculators, age charts and sourced food-safety guides.",
     "featured": false
+  },
+  {
+    "name": "KeyBench",
+    "url": "https://typingtestfree.online/",
+    "description": "Free online typing test measuring words per minute and accuracy, with WPM percentile, by-age benchmarks, and Hindi, SSC CGL and CASPer practice guides.",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "featured": false
   }
 ]
