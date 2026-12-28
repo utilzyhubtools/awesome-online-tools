@@ -5394,6 +5394,14 @@
     "featured": false
   },
   {
+    "name": "Rise Peak llms.txt Generator",
+    "url": "https://risepeakdigital.com/tools/llms-txt-generator/",
+    "description": "Free browser tool that builds an llms.txt in the llmstxt.org format, imports URLs or sitemap snippets, and checks existing files.",
+    "category": "SEO Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Audio Tools",
     "description": "Compare 14 keyboard sounds for free in your browser, with separate paid Windows and Mac apps available after a three-day trial.",
     "featured": false,
