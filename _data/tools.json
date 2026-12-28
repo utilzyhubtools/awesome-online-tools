@@ -6088,5 +6088,14 @@
     "pricing": "Free",
     "description": "Free no-login browser tools for dog and cat parents, including printable lost-pet posters, feeding calculators, age charts and sourced food-safety guides.",
     "featured": false
+  },
+  {
+    "name": "Tools2Live Edit PDF",
+    "url": "https://tools2live.com/pdf/edit-pdf.html",
+    "description": "Edit PDF files in your browser: select and truly delete text, white-out areas, add text, then save. No upload, no sign-up.",
+    "category": "PDF Tools",
+    "pricing": "Free",
+    "featured": false
   }
+
 ]
