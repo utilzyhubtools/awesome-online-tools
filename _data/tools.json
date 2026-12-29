@@ -1291,6 +1291,14 @@
     "featured": false
   },
   {
+    "name": "MT940 and CAMT.053 to CSV Converter",
+    "url": "https://traqxsoftware.com/mt940-camt053-to-csv",
+    "description": "Convert MT940 and CAMT.053 bank statement files to CSV in the browser, checking each statement against its opening and closing balances.",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
