@@ -6088,5 +6088,13 @@
     "pricing": "Free",
     "description": "Free no-login browser tools for dog and cat parents, including printable lost-pet posters, feeding calculators, age charts and sourced food-safety guides.",
     "featured": false
+  },
+  {
+    "name": "BaZi Field Notes",
+    "url": "https://bazi-field-notes.vercel.app",
+    "category": "Calculator Tools",
+    "description": "Free BaZi (Four Pillars) calculator with identity card, Day Master, Five Elements balance and compatibility check, explained in plain English, no sign-up.",
+    "pricing": "Freemium",
+    "featured": false
   }
 ]
