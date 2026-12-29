@@ -6513,4 +6513,11 @@
     "description": "Free dog care resource with breed profiles, training and feeding guides, and a dog food calculator for portioning meals by weight.",
     "featured": false
   }
-]
+,  {
+    "name": "CalcuSolved",
+    "url": "https://calcusolved.com",
+    "description": "60 free online calculators for everyday, money, math, finance, school, health, travel and home — no signup, calculations run in your browser.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  }]
