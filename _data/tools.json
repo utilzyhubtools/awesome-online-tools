@@ -2343,6 +2343,14 @@
     "featured": false
   },
   {
+    "name": "InstantPDF",
+    "url": "https://www.instantpdf.net/",
+    "description": "Free PDF and Office tools: 12 run locally in your browser without uploading, plus five Office conversions and OCR, no sign-up.",
+    "category": "PDF Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Calculator Tools",
     "description": "Free Navy body composition and military fitness calculators with measurement guides and current official standards.",
     "featured": false,
