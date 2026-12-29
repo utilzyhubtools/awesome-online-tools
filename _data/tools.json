@@ -6218,6 +6218,14 @@
     "featured": false
   },
   {
+    "name": "Fullscreen Text",
+    "url": "https://full-screen.app/",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Display any short message as auto-fitted fullscreen big text locally in your browser, with Screen Wake Lock, 1080p PNG export, and shareable links.",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Convert iPhone HEIC photos to JPG free in your browser, no upload, with batch support and original quality options.",
     "featured": false,
