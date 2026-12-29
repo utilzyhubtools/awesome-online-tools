@@ -5187,6 +5187,14 @@
     "featured": false
   },
   {
+    "name": "HVACSeek Heat Pump Installation Cost Calculator",
+    "url": "https://hvacseek.com/calculators/heat-pump-installation-cost/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Estimate installed costs for ducted or ductless heat pumps and adjust the total for ductwork, extra work and confirmed credits.",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
