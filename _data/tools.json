@@ -6073,6 +6073,14 @@
     "description": "Resize JPG, PNG and WebP photos in the browser by pixels, centimetres, millimetres or inches, or to a target file size.",
     "featured": false
   },
+    {
+      "name": "YourTool Image Compressor",
+      "url": "https://yourtool.top/image-compressor",
+      "category": "Image Tools",
+      "pricing": "Free",
+      "description": "Compress JPG, PNG and WebP images in your browser with quality control and before-and-after size preview. Free, no sign-up, files stay on your device.",
+      "featured": false
+    },
   {
     "category": "Pets / Animal Care",
     "description": "Check whether foods, houseplants, essential oils and household products are safe or toxic for cats.",
