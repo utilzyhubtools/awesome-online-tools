@@ -1291,6 +1291,14 @@
     "featured": false
   },
   {
+    "name": "Billsmith",
+    "url": "https://billsmith.app/",
+    "category": "Finance Tools",
+    "pricing": "Freemium",
+    "description": "Free invoice, estimate and receipt maker with UK VAT, CIS and US sales tax. Saves as PDF or Word, no sign-up.",
+    "featured": false
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
