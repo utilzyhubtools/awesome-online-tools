@@ -5187,6 +5187,14 @@
     "featured": false
   },
   {
+    "name": "TRAQX Craft Fair Profit Calculator",
+    "url": "https://traqxsoftware.com/craft-fair-profit-calculator",
+    "description": "Work out the profit from a craft fair or market stall in pounds, after goods, stall fee, travel and card fees. Runs in the browser.",
+    "category": "Calculator Tools",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
