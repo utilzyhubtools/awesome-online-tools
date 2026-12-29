@@ -2020,6 +2020,14 @@
     "featured": false
   },
   {
+    "name": "systemd Service File Generator",
+    "url": "https://coldwa.st/systemd-service-generator.html",
+    "description": "Build a systemd service unit in your browser, with options for restart policy, dependencies and installation commands.",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "name": "Filenoodle",
     "url": "https://filenoodle.com/",
     "description": "Free browser-based tools to merge, compress, split, convert and sign PDFs, edit images and handle everyday file tasks, with no uploads, account or ads.",
