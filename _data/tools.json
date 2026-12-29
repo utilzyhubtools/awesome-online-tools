@@ -1219,6 +1219,14 @@
     "featured": false
   },
   {
+    "name": "Crisplo US Tariff Audit",
+    "url": "https://crisplo.com/free-us-tariff-audit",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Audit FedEx, DHL, UPS and Easyship CSV or PDF invoices locally in browser to separate US statutory CBP duty from carrier brokerage surcharges.",
+    "featured": false
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
