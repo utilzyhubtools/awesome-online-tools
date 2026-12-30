@@ -2631,6 +2631,14 @@
     "featured": false
   },
   {
+    "name": "SignLane",
+    "url": "https://signlane.runlocaltools.com/",
+    "category": "PDF Tools",
+    "pricing": "Freemium",
+    "description": "Fill PDF forms with AcroForm detection, add signatures, permanently redact text, and merge, split or compress files locally in your browser.",
+    "featured": false
+  },
+  {
     "category": "Calculator Tools",
     "description": "Free Navy body composition and military fitness calculators with measurement guides and current official standards.",
     "featured": false,
