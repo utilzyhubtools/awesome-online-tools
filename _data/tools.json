@@ -1,5 +1,13 @@
 [
   {
+    "category": "Audio Tools",
+    "description": "Free browser-local online audio diagnostic lab for testing speakers, headphones, mic, audio latency, decibels, tone frequencies, and colored noise with zero uploads.",
+    "featured": false,
+    "name": "SoundTestBox",
+    "pricing": "Free",
+    "url": "https://soundtestbox.com/"
+  },
+  {
     "category": "Network Tools",
     "description": "Preview your webcam in your browser and verify that the camera works before joining a video call.",
     "featured": false,
