@@ -7458,6 +7458,14 @@
     "featured": false
   },
   {
+    "name": "Verpeak 42 AI Bots Checker",
+    "url": "https://verpeak.com/tools/ai-bots-checker",
+    "description": "Test live robots.txt and llms.txt rules against 42 AI search and training crawlers including Googlebot, OAI-SearchBot, PerplexityBot, and ClaudeBot without signup.",
+    "category": "SEO Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Audio Tools",
     "description": "Compare 14 keyboard sounds for free in your browser, with separate paid Windows and Mac apps available after a three-day trial.",
     "featured": false,
