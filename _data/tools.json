@@ -8759,6 +8759,14 @@
     "category": "Pets / Animal Care",
     "pricing": "Free",
     "description": "Twenty-nine free dog and cat calculators for puppy weight, feeding, age and crate size, with every formula explained and sourced.",
+      "featured": false
+    },
+    {
+      "name": "SlidesFetch",
+      "url": "https://slidesfetch.com/",
+      "category": "Education Tools",
+      "pricing": "Free",
+      "description": "Download SlideShare presentations as PPT or PDF from a public link, with image and document exports available in your browser.",
     "featured": false
   }
 ]
