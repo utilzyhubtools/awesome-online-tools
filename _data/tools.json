@@ -1291,6 +1291,14 @@
     "featured": false
   },
   {
+    "category": "Finance Tools",
+    "description": "Audit DHL, FedEx, UPS, and Shopify duty/tax CSV or PDF invoices locally in your browser to separate statutory customs duty from carrier brokerage fees with zero file uploads.",
+    "featured": false,
+    "name": "Crisplo US Tariff Auditor",
+    "pricing": "Freemium",
+    "url": "https://crisplo.com/free-us-tariff-audit"
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
