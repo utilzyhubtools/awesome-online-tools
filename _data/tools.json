@@ -221,7 +221,7 @@
     "featured": false,
     "name": "PayeCalc NZ",
     "pricing": "Free",
-    "url": "https://payecalc.co.nz/"
+    "url": "https://payecalc.co.nz/"   },   {     "category": "Finance Tools",     "description": "Free Malaysia payroll and salary calculator showing estimated net pay after EPF, SOCSO, EIS and PCB, with a payslip-style breakdown for employees and HR teams.",     "featured": false,     "name": "SalaryCalculator Malaysia",     "pricing": "Free",     "url": "https://mysalarycalculator.my/payroll-calculator/"
   },
   {
     "name": "AutoTaxCheck",
