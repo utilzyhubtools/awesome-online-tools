@@ -6513,4 +6513,4 @@
     "description": "Free dog care resource with breed profiles, training and feeding guides, and a dog food calculator for portioning meals by weight.",
     "featured": false
   }
-]
+, {"name": "AllTools Online", "url": "https://all-tools-tech.vercel.app/", "category": "Productivity", "pricing": "Free", "description": "57 free online tools for PDF, image, developer, content and daily tasks. Everything runs in your browser: zero uploads, no sign-up, 10 languages.", "featured": false}]
