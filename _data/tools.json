@@ -1603,6 +1603,14 @@
     "featured": false
   },
   {
+    "name": "HoursLeft Retainer Calculator",
+    "url": "https://hoursleft.shabsand.com/retainer-calculator",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Enter monthly retainer hours, a rollover rule and hours used to see what rolls over, what expires and the overage to bill, with no account.",
+    "featured": false
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
