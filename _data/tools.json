@@ -1627,6 +1627,14 @@
     "featured": false
   },
   {
+    "name": "OnceBill",
+    "url": "https://oncebill.xiaomidi.fun/",
+    "description": "Offline-first contractor invoice and estimate PWA with integer-cent math, deposit tracking, QR payment links, and browser PDF export; three free exports, optional one-time upgrade.",
+    "category": "Finance Tools",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
