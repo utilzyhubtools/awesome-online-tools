@@ -1627,6 +1627,14 @@
     "featured": false
   },
   {
+    "name": "Guía Extranjeros Autónomo Calculator",
+    "url": "https://guiaextranjeros.es/en/calculadora-autonomo/",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Free calculator for self-employed people in Spain: autónomo social security contribution by income bracket, flat rate, regional income tax and quarterly Modelo 130.",
+    "featured": false
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
