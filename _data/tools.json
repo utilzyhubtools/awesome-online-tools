@@ -3287,6 +3287,14 @@
     "featured": false
   },
   {
+    "name": "PubOpen",
+    "url": "https://pub.shabsand.com/en",
+    "category": "PDF Tools",
+    "pricing": "Freemium",
+    "description": "Convert Microsoft Publisher .pub files to PDF without Publisher; one file free with no sign-up, whole folders from $9.",
+    "featured": false
+  },
+  {
     "category": "Calculator Tools",
     "description": "Free Navy body composition and military fitness calculators with measurement guides and current official standards.",
     "featured": false,
