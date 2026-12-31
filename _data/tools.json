@@ -4474,6 +4474,14 @@
     "featured": false
   },
   {
+    "name": "NuboTrip",
+    "url": "https://nubotrip.com",
+    "category": "Travel Tools",
+    "pricing": "Free",
+    "description": "Check bilateral visa rules, official digital arrival cards, carrier roaming vs 5G eSIM costs, and EU261 flight delay compensation across 14 destinations.",
+    "featured": false
+  },
+  {
     "category": "Design Tools",
     "description": "Open-source browser-based 2D and 3D floor plan CAD studio with DXF import, sketch tracing, material takeoff, and PDF, DXF, OBJ, and STL export.",
     "featured": false,
