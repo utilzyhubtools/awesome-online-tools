@@ -3154,6 +3154,14 @@
     "url": "https://www.truedraftcad.com/"
   },
   {
+    "name": "VelvetSeal",
+    "url": "https://seal.deepfundai.com/",
+    "description": "Browser-only studio for wax-sealed digital letters encoded in #v1 URL fragments with recipient-timezone midnight locks, local Polaroid previews, and printable A5 or 4x6 QR postcard PDFs.",
+    "category": "Design Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Design Tools",
     "description": "Upload a video frame and check whether TikTok, Instagram Reels or YouTube Shorts interface will cover your on-screen text.",
     "featured": false,
