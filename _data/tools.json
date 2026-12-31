@@ -8760,5 +8760,13 @@
     "pricing": "Free",
     "description": "Twenty-nine free dog and cat calculators for puppy weight, feeding, age and crate size, with every formula explained and sourced.",
     "featured": false
+  },
+  {
+    "name": "WareRushAI",
+    "url": "https://warerushai.com/",
+    "description": "European multichannel e-commerce and warehouse operations workspace unifying real-time multi-warehouse stock sync, automated EU VAT invoicing, 60+ courier labels, and an OAuth 2.1 Remote MCP server for AI assistants.",
+    "category": "AI Tools",
+    "pricing": "Freemium",
+    "featured": false
   }
 ]
