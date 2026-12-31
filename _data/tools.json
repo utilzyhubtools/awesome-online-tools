@@ -9001,4 +9001,13 @@
     "description": "Twenty-nine free dog and cat calculators for puppy weight, feeding, age and crate size, with every formula explained and sourced.",
     "featured": false
   }
+,
+  {
+    "name": "ToolJars",
+    "url": "https://tooljars.com",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Forty-five free browser tools for images, PDFs, QR codes, calculators, converters, text and more, with no uploads or sign-up required.",
+    "featured": false
+  }
 ]
