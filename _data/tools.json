@@ -2236,7 +2236,7 @@
     "featured": false
   },
   {
-    "category": "Education Tools",
+    "name": "Glitch Text Generator", "url": "https://glitchtextsgenerator.online/", "description": "Convert plain text into creepy, cursed, zalgo and glitch Unicode styles with adjustable intensity for copy-paste names and bios.", "category": "Writing Tools", "pricing": "Free", "featured": false }, { "category": "Education Tools",
     "description": "Free random space object generator with 79 celestial profiles, daily puzzle, spin wheel and weight calculator. No signup required.",
     "featured": false,
     "name": "CosmoRandom",
