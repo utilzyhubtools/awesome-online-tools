@@ -1683,6 +1683,14 @@
     "url": "https://egtool.net/"
   },
   {
+    "name": "Anion Gap Calculator",
+    "url": "https://aniongapcalculator.online/",
+    "description": "Educational serum anion gap calculator with optional potassium, albumin correction, US/SI units, worked examples; not medical advice, consult clinician.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "AI Tools",
     "description": "Free AI tool discovery platform. Browse AI tools by category, tag and use case, with editor-reviewed listings, accurate category fit and no paywall.",
     "featured": false,
