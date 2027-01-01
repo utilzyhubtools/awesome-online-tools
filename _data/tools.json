@@ -7851,6 +7851,14 @@
     "featured": false
   },
   {
+    "name": "Mixbeatly",
+    "url": "https://mixbeatly.com/",
+    "description": "Plays a drum pad and builds beats in the browser, with a metronome, tuners, audio effects, and a file trimmer, joiner and converter.",
+    "category": "Audio Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Hindi Tools",
     "description": "Free Hinglish tools for India: background remover, photo enhancer, resume builder, GST invoice maker and passport photo maker, without signup or watermark.",
     "featured": false,
