@@ -4034,6 +4034,14 @@
     "featured": false
   },
   {
+    "name": "Denny Bracket",
+    "url": "https://bracket.iamdenny.com/",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "description": "Create tournament brackets, round-robin schedules and classroom this-or-that voting games in your browser, then share or print results without signing up.",
+    "featured": false
+  },
+  {
     "category": "Productivity Tools",
     "description": "Free browser tools for PDFs, images, text and Asia-focused calculators; no sign-up, files processed locally on your device.",
     "featured": false,
