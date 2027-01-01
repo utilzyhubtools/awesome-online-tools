@@ -2796,6 +2796,14 @@
     "featured": false
   },
   {
+    "name": "FreeKitHub",
+    "url": "https://freekithub.com/",
+    "description": "Suite of 81 free browser-based utilities for developers, designers, and everyday tasks—JSON, QR, diff, color, PDF, and image tools in 18 languages.",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "name": "Filenoodle",
     "url": "https://filenoodle.com/",
     "description": "Free browser-based tools to merge, compress, split, convert and sign PDFs, edit images and handle everyday file tasks, with no uploads, account or ads.",
@@ -3318,7 +3326,14 @@
     "description": "Convert Microsoft Publisher .pub files to PDF online without Publisher installed; one file free, whole folders by one-time payment.",
     "featured": false
   },
-  {"name":"FilerTools","url":"https://filertools.com","description":"255+ free browser-local PDF, image, ZIP and Office tools with zero file upload, no sign-up, no watermarks and exact-KB compression.","category":"PDF Tools","pricing":"Free","featured":false},
+  {
+    "name": "FilerTools",
+    "url": "https://filertools.com",
+    "description": "255+ free browser-local PDF, image, ZIP and Office tools with zero file upload, no sign-up, no watermarks and exact-KB compression.",
+    "category": "PDF Tools",
+    "pricing": "Free",
+    "featured": false
+  },
   {
     "category": "Calculator Tools",
     "description": "Free Navy body composition and military fitness calculators with measurement guides and current official standards.",
