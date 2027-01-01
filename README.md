@@ -924,6 +924,7 @@ A community directory of free online tools submitted by their makers — calcula
 
 ### Productivity Tools
 
+- [cpstest.top](https://cpstest.top/) — 69+ free browser-local click speed (CPS), reaction time, typing WPM, and mouse/keyboard/monitor/gamepad hardware diagnostic tools with zero signup and PNG report exports.
 - [GoodDo Tools](https://tools.gooddo.net/) — Free browser toolbox for PDF and image tasks, writing, unit conversion, JSON formatting and developer utilities. _Free_
 - [RozKaTool](https://asaantools.pages.dev/) — Free browser tools for PDFs, images, text and Asia-focused calculators; no sign-up, files processed locally on your device. _Free_
 - [Reaction Time Hub](https://reactiontimehub.com) — Free browser tests for reaction time, click speed and mouse performance, with personal bests saved on your device and no sign-up. _Free_
