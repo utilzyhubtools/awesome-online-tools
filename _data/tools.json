@@ -1619,11 +1619,11 @@
     "featured": false
   },
   {
-    "name": "Pure Gold Calculator",
-    "url": "https://puregoldcalculator.com/",
+    "name": "Pure Gold Calculator", "url": "https://puregoldcalculator.com/", "category": "Finance Tools", "pricing": "Free", "description": "Estimate melt value of gold jewellery, scrap gold and coins from live spot prices, with price per gram by karat.", "featured": false }, { "name": "MoneyNestHub Compound Interest Calculator",
+    "url": "https://moneynesthub.com/compound-interest-calculator/",
     "category": "Finance Tools",
     "pricing": "Free",
-    "description": "Estimate melt value of gold jewellery, scrap gold and coins from live spot prices, with price per gram by karat.",
+    "description": "Calculate savings growth from an initial amount, monthly contributions, annual interest rate, and years, with monthly compounding and year-by-year breakdowns.",
     "featured": false
   },
   {
