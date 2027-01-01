@@ -3318,7 +3318,14 @@
     "description": "Convert Microsoft Publisher .pub files to PDF online without Publisher installed; one file free, whole folders by one-time payment.",
     "featured": false
   },
-  {"name":"FilerTools","url":"https://filertools.com","description":"255+ free browser-local PDF, image, ZIP and Office tools with zero file upload, no sign-up, no watermarks and exact-KB compression.","category":"PDF Tools","pricing":"Free","featured":false},
+  {
+    "name": "FilerTools",
+    "url": "https://filertools.com",
+    "description": "255+ free browser-local PDF, image, ZIP and Office tools with zero file upload, no sign-up, no watermarks and exact-KB compression.",
+    "category": "PDF Tools",
+    "pricing": "Free",
+    "featured": false
+  },
   {
     "category": "Calculator Tools",
     "description": "Free Navy body composition and military fitness calculators with measurement guides and current official standards.",
@@ -7848,6 +7855,14 @@
     "category": "Audio Tools",
     "pricing": "Free",
     "description": "Free browser audio tests for speakers, headphones, left-right channels, surround, bass and microphones, plus tone and noise generators.",
+    "featured": false
+  },
+  {
+    "name": "TempoVela Ad-Free Metronome",
+    "url": "https://moretea-lab.tech/tools/ad-free-metronome/",
+    "category": "Audio Tools",
+    "pricing": "Free",
+    "description": "Practice with a browser-based metronome, subdivisions, tap tempo, and drift-free Web Audio clicks; no ads, accounts, or uploads required.",
     "featured": false
   },
   {
