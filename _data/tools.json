@@ -8491,7 +8491,7 @@
     "featured": false
   },
   {
-    "category": "Image Tools",
+    "name": "TOOLBOX 365", "url": "https://toolbox365.pages.dev/", "description": "97 free English and Arabic browser tools for PDFs, images, text, and calculations, with no sign-up and local processing.", "category": "Productivity Tools", "pricing": "Free", "featured": false }, { "category": "Image Tools",
     "description": "Convert iPhone HEIC photos to JPG free in your browser, no upload, with batch support and original quality options.",
     "featured": false,
     "name": "DataHub HEIC to JPG",
