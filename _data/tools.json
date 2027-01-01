@@ -2796,6 +2796,14 @@
     "featured": false
   },
   {
+    "name": "Postie",
+    "url": "https://shivammahajan.com/postie/",
+    "description": "Send HTTP requests in a browser, inspect response headers and bodies, and reuse named request templates without creating an account.",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "name": "Filenoodle",
     "url": "https://filenoodle.com/",
     "description": "Free browser-based tools to merge, compress, split, convert and sign PDFs, edit images and handle everyday file tasks, with no uploads, account or ads.",
