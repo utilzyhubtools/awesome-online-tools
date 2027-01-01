@@ -8491,6 +8491,14 @@
     "featured": false
   },
   {
+    "name": "Calmer Internet",
+    "url": "https://calmer-internet.vercel.app/",
+    "description": "32 free browser tools for images, PDFs, video and text that run entirely on your device — no uploads, no signup, no watermark.",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Convert iPhone HEIC photos to JPG free in your browser, no upload, with batch support and original quality options.",
     "featured": false,
