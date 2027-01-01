@@ -9001,5 +9001,14 @@
     "pricing": "Free",
     "description": "Twenty-nine free dog and cat calculators for puppy weight, feeding, age and crate size, with every formula explained and sourced.",
     "featured": false
+  },
+
+  {
+    "name": "FreeFixBox",
+    "url": "https://freefixbox.me/",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "122 free browser tools for images, PDFs, text, creator, developer, student and calculator tasks. No sign-up, no limits, files never leave your device.",
+    "featured": false
   }
 ]
