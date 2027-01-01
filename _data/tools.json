@@ -9001,5 +9001,13 @@
     "pricing": "Free",
     "description": "Twenty-nine free dog and cat calculators for puppy weight, feeding, age and crate size, with every formula explained and sourced.",
     "featured": false
+  },
+  {
+    "name": "SalahOrbit",
+    "url": "https://salahorbit.com/tasbih/",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Free digital tasbih counter for dhikr in your browser, with preset phrases, custom targets, vibration feedback and no signup required.",
+    "featured": false
   }
 ]
