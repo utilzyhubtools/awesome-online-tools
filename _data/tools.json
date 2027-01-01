@@ -3320,6 +3320,14 @@
   },
   {"name":"FilerTools","url":"https://filertools.com","description":"255+ free browser-local PDF, image, ZIP and Office tools with zero file upload, no sign-up, no watermarks and exact-KB compression.","category":"PDF Tools","pricing":"Free","featured":false},
   {
+    "name": "YesToolbox Unlock PDF",
+    "url": "https://yestoolbox.com/pdf-unlock/",
+    "description": "Save a copy of a PDF without its password or print and copy limits; decrypted in the browser, and the password must be known.",
+    "category": "PDF Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Calculator Tools",
     "description": "Free Navy body composition and military fitness calculators with measurement guides and current official standards.",
     "featured": false,
