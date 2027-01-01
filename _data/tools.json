@@ -9001,5 +9001,13 @@
     "pricing": "Free",
     "description": "Twenty-nine free dog and cat calculators for puppy weight, feeding, age and crate size, with every formula explained and sourced.",
     "featured": false
+  },
+  {
+    "name": "SwiftPDF",
+    "url": "https://swiftpdf-tools-242.pages.dev/compress-pdf/",
+    "description": "36 free PDF tools that run entirely in your browser — compress, merge, split, convert and sign with no uploads or sign-up.",
+    "category": "PDF Tools",
+    "pricing": "Free",
+    "featured": false
   }
 ]
