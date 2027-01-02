@@ -6948,6 +6948,14 @@
     "featured": false
   },
   {
+    "name": "CPM.calc",
+    "url": "https://www.cpm-calculator.xyz/",
+    "description": "Calculate advertising CPM, target budgets, impressions, CPC, CPA, reach, and frequency scenarios directly in your browser with no signup.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
