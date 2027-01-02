@@ -6948,6 +6948,14 @@
     "featured": false
   },
   {
+    "name": "StormWatt",
+    "url": "https://getstormwatt.com",
+    "description": "Free calculator that sizes a battery station or generator for outages and checks if your generator can run your essentials.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
