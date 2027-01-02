@@ -2796,6 +2796,14 @@
     "featured": false
   },
   {
+    "name": "Rocket Sloth Ad Layout Demo",
+    "url": "https://rocketsloth.ai/demo",
+    "description": "Compare sample ad placements on a game site article, a web app dashboard and a data tool without loading real ads.",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "name": "Filenoodle",
     "url": "https://filenoodle.com/",
     "description": "Free browser-based tools to merge, compress, split, convert and sign PDFs, edit images and handle everyday file tasks, with no uploads, account or ads.",
