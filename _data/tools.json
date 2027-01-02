@@ -7539,6 +7539,14 @@
     "featured": false
   },
   {
+    "name": "Gamma Field Tools",
+    "url": "https://gammafield.net/tools/",
+    "description": "Fifteen free browser tools: thirteen business and money calculators plus a prompt checker and persona builder, with no signup required.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
