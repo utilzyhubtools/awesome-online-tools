@@ -9834,6 +9834,14 @@
     "featured": false
   },
   {
+    "name": "OmniCalcX Image DPI Checker & Converter",
+    "url": "https://omnicalcx.com/tools/check-and-change-image-dpi",
+    "description": "Free client-side tool that inspects and losslessly updates JPEG and PNG DPI headers to 300 or 600 DPI without uploading files or re-encoding pixels.",
+    "category": "Image Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Pets / Animal Care",
     "description": "Check whether foods, houseplants, essential oils and household products are safe or toxic for cats.",
     "featured": false,
