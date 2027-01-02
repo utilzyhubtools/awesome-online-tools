@@ -3318,7 +3318,14 @@
     "description": "Convert Microsoft Publisher .pub files to PDF online without Publisher installed; one file free, whole folders by one-time payment.",
     "featured": false
   },
-  {"name":"FilerTools","url":"https://filertools.com","description":"255+ free browser-local PDF, image, ZIP and Office tools with zero file upload, no sign-up, no watermarks and exact-KB compression.","category":"PDF Tools","pricing":"Free","featured":false},
+  {
+    "name": "FilerTools",
+    "url": "https://filertools.com",
+    "description": "255+ free browser-local PDF, image, ZIP and Office tools with zero file upload, no sign-up, no watermarks and exact-KB compression.",
+    "category": "PDF Tools",
+    "pricing": "Free",
+    "featured": false
+  },
   {
     "category": "Calculator Tools",
     "description": "Free Navy body composition and military fitness calculators with measurement guides and current official standards.",
@@ -8488,6 +8495,14 @@
     "category": "Productivity Tools",
     "pricing": "Free",
     "description": "Turn a long SharePoint or OneDrive address into a short direct link to the same file or folder, in your browser.",
+    "featured": false
+  },
+  {
+    "name": "ToolkitSmith",
+    "url": "https://toolkitsmith.com/",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "227 free browser tools for PDFs, images, text, code, conversions and calculators that run on your device, with no signup or uploads.",
     "featured": false
   },
   {
