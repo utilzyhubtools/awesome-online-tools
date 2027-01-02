@@ -4034,6 +4034,14 @@
     "featured": false
   },
   {
+    "name": "Quizboard Maker",
+    "url": "https://www.quizboardly.xyz/",
+    "description": "Create Jeopardy-style classroom review quiz boards in your browser with 14 subject templates, team scoring, and offline HTML export.",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Productivity Tools",
     "description": "Free browser tools for PDFs, images, text and Asia-focused calculators; no sign-up, files processed locally on your device.",
     "featured": false,
