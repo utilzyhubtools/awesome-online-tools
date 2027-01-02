@@ -2972,6 +2972,14 @@
     "featured": false
   },
   {
+    "name": "Laptop Stress Test",
+    "url": "https://yorben.me/laptop-test/",
+    "description": "Runs every processor core for one, three or ten minutes and shows how much of its top speed your laptop keeps when it gets hot.",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "name": "Filenoodle",
     "url": "https://filenoodle.com/",
     "description": "Free browser-based tools to merge, compress, split, convert and sign PDFs, edit images and handle everyday file tasks, with no uploads, account or ads.",
