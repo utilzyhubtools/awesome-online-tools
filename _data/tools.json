@@ -3543,6 +3543,14 @@
     "featured": false
   },
   {
+    "name": "U.S. Division 09 (09 91 00) Painting Addenda Scope & Page Extractor",
+    "url": "https://dukyoung1537-dot.github.io/div09-painting-addenda-kit/",
+    "category": "PDF Tools",
+    "pricing": "Freemium",
+    "description": "Flags Division 09 painting scope changes in construction addenda PDFs with page numbers, parsed locally in the browser; optional paid kit.",
+    "featured": false
+  },
+  {
     "category": "Calculator Tools",
     "description": "Free Navy body composition and military fitness calculators with measurement guides and current official standards.",
     "featured": false,
