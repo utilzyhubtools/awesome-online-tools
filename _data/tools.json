@@ -9896,5 +9896,13 @@
     "pricing": "Free",
     "description": "Compare US dry dog food cost per pound and per 1,000 kcal across 221 recipes, searchable by name or UPC.",
     "featured": false
+  },
+  {
+    "name": "PixelDPI",
+    "url": "https://imagedpitool.blogspot.com/",
+    "category": "Image Tools",
+    "pricing": "Free",
+    "description": "Change or check JPG, PNG and WEBP image DPI in your browser, with batch conversion and no file uploads.",
+    "featured": false
   }
 ]
