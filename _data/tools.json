@@ -7539,6 +7539,14 @@
     "featured": false
   },
   {
+    "name": "Bitumen Calculator",
+    "url": "https://gravnest.com/tools/bitumen-calculator",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Calculate bitumen quantity for road construction from area, thickness and density, with a worked example and material guide.",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
