@@ -9001,5 +9001,13 @@
     "pricing": "Free",
     "description": "Twenty-nine free dog and cat calculators for puppy weight, feeding, age and crate size, with every formula explained and sourced.",
     "featured": false
+  },
+  {
+    "name": "I Ching Daily",
+    "url": "https://iching-daily.vercel.app/",
+    "description": "Toss three coins in your browser to get a daily I Ching hexagram, with plain-English readings for all sixty-four hexagrams.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
   }
 ]
