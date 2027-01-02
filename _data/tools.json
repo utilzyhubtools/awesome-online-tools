@@ -7,8 +7,7 @@
     "pricing": "Free",
     "url": "https://devicetoolshed.com/webcam-test/"
   },
-  {
-    "name": "IsDownNow",
+  {"name": "Joule to Calorie Converter", "url": "https://jouletocalorie.online/", "description": "Convert joules to calories and back across thermochemical, International Table and food kilocalorie standards, with formula shown.", "category": "Calculator Tools", "pricing": "Free"}, {"name": "IsDownNow",
     "url": "https://isdownnow.com/",
     "description": "Check in real time whether 3,226+ websites, cloud providers, social networks, and gaming services are down, with live outage reports and browser tools.",
     "category": "Network Tools",
