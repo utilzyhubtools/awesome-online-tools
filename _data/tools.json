@@ -9305,6 +9305,14 @@
     "description": "Large browser-based collection of mortgage, tax, salary, PDF, photo, QR and everyday calculators without sign-up required.",
     "featured": false
   },
+    {
+    "name": "SleevePress — Musician EPK Builder",
+    "url": "https://musicianepk.com/",
+    "description": "Build an electronic press kit for musicians and export it as standalone HTML, a one-page PDF or a hosted page.",
+    "category": "Productivity Tools",
+    "pricing": "Freemium",
+    "featured": false
+  },
   {
     "category": "Image Tools",
     "description": "Convert iPhone HEIC photos to JPG free in your browser, no upload, with batch support and original quality options.",
