@@ -5065,6 +5065,14 @@
     "description": "Convert SVG graphics and logos into watertight STL and multi-color 3MF files locally in your browser without uploading.",
     "featured": false
   },
+    {
+    "name": "MascotKit — App Mascot Studio",
+    "url": "https://handdrawnmascot.com/",
+    "description": "Customize one hand-painted mascot for apps across welcome, loading, error, success and empty states using your brand colors.",
+    "category": "Design Tools",
+    "pricing": "Freemium",
+    "featured": false
+  },
   {
     "category": "Calculator Tools",
     "description": "63 free online calculators, PDF tools, converters and downloaders for finance, health, construction and everyday tasks, no sign-up required.",
