@@ -7539,6 +7539,14 @@
     "featured": false
   },
   {
+    "name": "Tumbler Pricing Calculator",
+    "url": "https://aimakemoney.io/creators/bailey-vann#tumbler-pricing",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Calculate a price per tumbler from materials, labor, batch setup, selling fees and target margin, then download a customer quote.",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
