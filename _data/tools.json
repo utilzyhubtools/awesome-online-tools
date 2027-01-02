@@ -5065,6 +5065,14 @@
     "description": "Convert SVG graphics and logos into watertight STL and multi-color 3MF files locally in your browser without uploading.",
     "featured": false
   },
+    {
+    "name": "KeepsakeQR — QR Code Gift Maker",
+    "url": "https://qrgiftmaker.com/",
+    "description": "Create a printable QR code gift card containing up to six photos, a personal letter and a music-box melody.",
+    "category": "Design Tools",
+    "pricing": "Freemium",
+    "featured": false
+  },
   {
     "category": "Calculator Tools",
     "description": "63 free online calculators, PDF tools, converters and downloaders for finance, health, construction and everyday tasks, no sign-up required.",
