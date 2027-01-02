@@ -2796,6 +2796,14 @@
     "featured": false
   },
   {
+    "name": "Zipline",
+    "url": "https://zipline.fast/",
+    "description": "Runs GitHub Actions jobs on hosted Linux machines with 2 to 64 vCPUs, billed by the millisecond, with 12,000 free vCPU-minutes every month.",
+    "category": "Developer Tools",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
     "name": "Filenoodle",
     "url": "https://filenoodle.com/",
     "description": "Free browser-based tools to merge, compress, split, convert and sign PDFs, edit images and handle everyday file tasks, with no uploads, account or ads.",
