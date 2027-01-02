@@ -1163,6 +1163,14 @@
     "featured": false
   },
   {
+    "name": "EFW2Sheet Local",
+    "url": "https://efw2.deepfundai.com/",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Convert payroll CSV files into SSA Pub 42-007 512-byte EFW2 W-2 reports with pre-AccuWage validation and Form 941 checks locally in your browser.",
+    "featured": false
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
