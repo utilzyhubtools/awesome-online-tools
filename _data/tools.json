@@ -200,6 +200,14 @@
     "url": "https://sellertoolshed.com/selling-price-calculator/"
   },
   {
+    "name": "EFW2Sheet Local",
+    "url": "https://efw2.deepfundai.com/",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Convert payroll CSV files into SSA Pub 42-007 512-byte EFW2 W-2 reports with pre-AccuWage validation and Form 941 checks locally in your browser.",
+    "featured": false
+  },
+  {
     "category": "Finance Tools",
     "description": "Scan bank or credit card CSV statements locally in your browser to find recurring subscriptions and silent price hikes without uploading data.",
     "featured": false,
@@ -1160,14 +1168,6 @@
     "category": "Finance Tools",
     "pricing": "Free",
     "description": "Turns a UPI ID into a printable payment QR code in the browser, with optional fixed amount and note, for small shops in India.",
-    "featured": false
-  },
-  {
-    "name": "EFW2Sheet Local",
-    "url": "https://efw2.deepfundai.com/",
-    "category": "Finance Tools",
-    "pricing": "Free",
-    "description": "Convert payroll CSV files into SSA Pub 42-007 512-byte EFW2 W-2 reports with pre-AccuWage validation and Form 941 checks locally in your browser.",
     "featured": false
   },
   {
