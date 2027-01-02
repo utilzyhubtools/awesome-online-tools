@@ -8314,6 +8314,14 @@
     "featured": false
   },
   {
+    "category": "SEO Tools",
+    "description": "Free bulk Domain Rating checker for up to 100 domains, plus 19 no-account SEO tools including dofollow/nofollow link checking.",
+    "featured": false,
+    "name": "CheckDR",
+    "pricing": "Free",
+    "url": "https://checkdr.net/"
+  },
+  {
     "category": "Audio Tools",
     "description": "Compare 14 keyboard sounds for free in your browser, with separate paid Windows and Mac apps available after a three-day trial.",
     "featured": false,
