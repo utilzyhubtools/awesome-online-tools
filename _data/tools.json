@@ -9306,6 +9306,14 @@
     "featured": false
   },
   {
+    "name": "ToolsLink",
+    "url": "https://toolslink.net/",
+    "description": "594 free tools that run entirely in your browser, including PDF, image, text, developer and QR utilities, with no uploads or sign-up.",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Convert iPhone HEIC photos to JPG free in your browser, no upload, with batch support and original quality options.",
     "featured": false,
