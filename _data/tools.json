@@ -2972,6 +2972,14 @@
     "featured": false
   },
   {
+    "name": "PlotDossier GIS File Converter",
+    "url": "https://plotdossier.com/en/tools/gis-file-converter",
+    "description": "Convert and validate Shapefile, DXF, GPX, KML and GeoJSON files locally in your browser, without signing up.",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "name": "Filenoodle",
     "url": "https://filenoodle.com/",
     "description": "Free browser-based tools to merge, compress, split, convert and sign PDFs, edit images and handle everyday file tasks, with no uploads, account or ads.",
