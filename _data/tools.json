@@ -6940,6 +6940,14 @@
     "featured": false
   },
   {
+    "name": "PSI to Bar Pressure Converter",
+    "url": "https://psitobar.online/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Convert PSI to bar and back with NIST constants, gauge and absolute modes, kPa and MPa results, charts and industry calculators.",
+    "featured": false
+  },
+  {
     "name": "Standard Deviation Calculator",
     "url": "https://thestandarddeviationcalculator.com/",
     "category": "Calculator Tools",
