@@ -1683,6 +1683,14 @@
     "url": "https://egtool.net/"
   },
   {
+    "category": "Calculator Tools",
+    "description": "Convert US liquid, dry and Imperial quarts to liters and back, with milliliters, cups and chart.",
+    "featured": false,
+    "name": "Quart to Liter Converter",
+    "pricing": "Free",
+    "url": "https://quarttoliter.com/"
+  },
+  {
     "category": "AI Tools",
     "description": "Free AI tool discovery platform. Browse AI tools by category, tag and use case, with editor-reviewed listings, accurate category fit and no paywall.",
     "featured": false,
