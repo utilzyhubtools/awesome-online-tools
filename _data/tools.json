@@ -9002,4 +9002,6 @@
     "description": "Twenty-nine free dog and cat calculators for puppy weight, feeding, age and crate size, with every formula explained and sourced.",
     "featured": false
   }
-]
+,
+
+  {"name":"CoopRank Server Tools","url":"https://cooprank.com/en/tools","description":"55 free zero-login game server config generators, Java 21 JVM flags calculators, TCP/UDP port checklists and RAM sizing tools covering 73 multiplayer games.","category":"Developer Tools","pricing":"Free","featured":false}]
