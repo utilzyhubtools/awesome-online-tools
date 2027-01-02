@@ -1683,6 +1683,14 @@
     "url": "https://egtool.net/"
   },
   {
+    "name": "Pascal to Bar Converter",
+    "url": "https://pascaltobar.online/",
+    "description": "Convert Pascal to bar using the exact SI relation, with MPa, kPa, hPa, mbar, atm and PSI equivalents.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "AI Tools",
     "description": "Free AI tool discovery platform. Browse AI tools by category, tag and use case, with editor-reviewed listings, accurate category fit and no paywall.",
     "featured": false,
