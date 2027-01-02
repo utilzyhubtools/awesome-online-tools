@@ -4699,7 +4699,7 @@
     "featured": false
   },
   {
-    "name": "VelvetSeal",
+    "name": "RGB to CMYK Converter", "url": "https://rgbtocmyk.org/", "category": "Design Tools", "pricing": "Free", "description": "Convert RGB, HEX and HSL colors to CMYK with calibrated ICC profiles and gamut warnings for print design.", "featured": false }, { "name": "VelvetSeal",
     "url": "https://seal.deepfundai.com/",
     "category": "Design Tools",
     "pricing": "Freemium",
