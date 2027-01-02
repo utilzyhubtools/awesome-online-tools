@@ -1707,6 +1707,14 @@
     "featured": false
   },
   {
+    "name": "True Take-Home Check",
+    "url": "https://witheunji1021-ops.github.io/-/",
+    "category": "Finance Tools",
+    "pricing": "Freemium",
+    "description": "Shows what one digital sale leaves on Etsy, Gumroad, Payhip, Polar and Ko-fi after fees, payout FX and fee VAT.",
+    "featured": false
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
