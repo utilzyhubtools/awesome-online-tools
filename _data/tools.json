@@ -8491,6 +8491,14 @@
     "featured": false
   },
   {
+    "name": "Tiny Web Tools",
+    "url": "https://tiny-web-tools.pages.dev/",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Twenty-one browser-only tools for images, PDF, print sheets, subtitles, barcodes, text and code; files never leave your device.",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Convert iPhone HEIC photos to JPG free in your browser, no upload, with batch support and original quality options.",
     "featured": false,
