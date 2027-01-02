@@ -9002,5 +9002,5 @@
     "description": "Twenty-nine free dog and cat calculators for puppy weight, feeding, age and crate size, with every formula explained and sourced.",
     "featured": false
   },
-  {"name": "Markup Calculator", "url": "https://markupcalculator.store/", "description": "Free markup and margin calculator for sellers: enter unit cost and markup percentage to get selling price, gross profit and equivalent gross margin, with reverse-cost, discount, fee and tax modes. No signup.", "category": "Finance Tools", "pricing": "Free", "featured": false}
+  {"name": "Markup Calculator", "url": "https://markupcalculator.store/", "description": "Free markup and margin calculator for sellers: enter cost and markup percentage to get selling price, gross profit and equivalent gross margin. No signup.", "category": "Finance Tools", "pricing": "Free", "featured": false}
 ]
