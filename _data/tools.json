@@ -9001,5 +9001,13 @@
     "pricing": "Free",
     "description": "Twenty-nine free dog and cat calculators for puppy weight, feeding, age and crate size, with every formula explained and sourced.",
     "featured": false
+  },
+  {
+    "name": "Concrete Calculator",
+    "url": "https://concretecalculatorr.store/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free concrete calculator for slabs, footings and columns: cubic yards, m3, CFT, bag counts, mix materials and cost, no signup.",
+    "featured": false
   }
 ]
