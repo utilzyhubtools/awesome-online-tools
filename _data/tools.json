@@ -8314,6 +8314,14 @@
     "featured": false
   },
   {
+    "name": "QueryLatch",
+    "url": "https://not1103.github.io/querylatch/",
+    "description": "Check Google Ads negative keyword lists against search term exports, compare match types and download the affected searches as a CSV.",
+    "category": "SEO Tools",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
     "category": "Audio Tools",
     "description": "Compare 14 keyboard sounds for free in your browser, with separate paid Windows and Mac apps available after a three-day trial.",
     "featured": false,
